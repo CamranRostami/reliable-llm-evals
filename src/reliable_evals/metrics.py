@@ -1,7 +1,9 @@
 """Deterministic metrics for paired response evaluation."""
 
+
 def match(response: str, reference: str) -> int:
     return int(" ".join(response.casefold().split()) == " ".join(reference.casefold().split()))
+
 
 def compare_cases(cases: list[dict]) -> dict:
     if not cases:
@@ -15,10 +17,19 @@ def compare_cases(cases: list[dict]) -> dict:
         if row["id"] in seen:
             raise ValueError("Duplicate case ID")
         seen.add(row["id"])
-        outcomes.append((match(row["baseline_response"], row["reference"]), match(row["candidate_response"], row["reference"])))
+        outcomes.append(
+            (
+                match(row["baseline_response"], row["reference"]),
+                match(row["candidate_response"], row["reference"]),
+            )
+        )
     n = len(outcomes)
-    return {"n": n, "baseline_accuracy": sum(b for b, _ in outcomes)/n,
-            "candidate_accuracy": sum(c for _, c in outcomes)/n,
-            "delta": sum(c-b for b,c in outcomes)/n,
-            "wins": sum(c>b for b,c in outcomes), "losses": sum(c<b for b,c in outcomes),
-            "ties": sum(c==b for b,c in outcomes)}
+    return {
+        "n": n,
+        "baseline_accuracy": sum(b for b, _ in outcomes) / n,
+        "candidate_accuracy": sum(c for _, c in outcomes) / n,
+        "delta": sum(c - b for b, c in outcomes) / n,
+        "wins": sum(c > b for b, c in outcomes),
+        "losses": sum(c < b for b, c in outcomes),
+        "ties": sum(c == b for b, c in outcomes),
+    }

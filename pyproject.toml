@@ -4,14 +4,25 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "reliable-llm-evals"
-version = "0.1.0"
-description = "Paired LLM evaluations with bootstrap uncertainty and regression checks"
+version = "0.2.0"
+description = "Paired LLM and agent evaluations with honest uncertainty: power analysis, cluster-aware tests, segment checks, and LLM-judge calibration"
 requires-python = ">=3.10"
 authors = [{name = "Kamran Rostami"}]
 license = {text = "MIT"}
+readme = "README.md"
+keywords = ["llm", "evaluation", "statistics", "bootstrap", "power-analysis", "mcnemar", "ai-reliability"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Intended Audience :: Science/Research",
+]
+
+[project.urls]
+Repository = "https://github.com/CamranRostami/reliable-llm-evals"
 
 [project.optional-dependencies]
-dev = ["pytest>=8"]
+dev = ["pytest>=8", "ruff>=0.8"]
 
 [project.scripts]
 reliable-evals = "reliable_evals.cli:main"
@@ -21,3 +32,10 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

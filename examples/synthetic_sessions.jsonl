@@ -1,0 +1,720 @@
+{"id":"s00-t00","session_id":"s00","segment":"account_access","reference":"resolution-00-00","baseline_response":"resolution-00-00","candidate_response":"resolution-00-00"}
+{"id":"s00-t01","session_id":"s00","segment":"account_access","reference":"resolution-00-01","baseline_response":"resolution-00-01","candidate_response":"resolution-00-01"}
+{"id":"s00-t02","session_id":"s00","segment":"account_access","reference":"resolution-00-02","baseline_response":"resolution-00-02","candidate_response":"resolution-00-02"}
+{"id":"s00-t03","session_id":"s00","segment":"account_access","reference":"resolution-00-03","baseline_response":"resolution-00-03","candidate_response":"resolution-00-03"}
+{"id":"s00-t04","session_id":"s00","segment":"account_access","reference":"resolution-00-04","baseline_response":"resolution-00-04","candidate_response":"resolution-00-04"}
+{"id":"s00-t05","session_id":"s00","segment":"account_access","reference":"resolution-00-05","baseline_response":"resolution-00-05","candidate_response":"resolution-00-05"}
+{"id":"s00-t06","session_id":"s00","segment":"account_access","reference":"resolution-00-06","baseline_response":"resolution-00-06","candidate_response":"resolution-00-06"}
+{"id":"s00-t07","session_id":"s00","segment":"account_access","reference":"resolution-00-07","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s00-t08","session_id":"s00","segment":"account_access","reference":"resolution-00-08","baseline_response":"resolution-00-08","candidate_response":"resolution-00-08"}
+{"id":"s00-t09","session_id":"s00","segment":"account_access","reference":"resolution-00-09","baseline_response":"escalate to agent","candidate_response":"resolution-00-09"}
+{"id":"s00-t10","session_id":"s00","segment":"account_access","reference":"resolution-00-10","baseline_response":"resolution-00-10","candidate_response":"resolution-00-10"}
+{"id":"s00-t11","session_id":"s00","segment":"account_access","reference":"resolution-00-11","baseline_response":"resolution-00-11","candidate_response":"resolution-00-11"}
+{"id":"s01-t00","session_id":"s01","segment":"billing","reference":"resolution-01-00","baseline_response":"resolution-01-00","candidate_response":"resolution-01-00"}
+{"id":"s01-t01","session_id":"s01","segment":"billing","reference":"resolution-01-01","baseline_response":"resolution-01-01","candidate_response":"resolution-01-01"}
+{"id":"s01-t02","session_id":"s01","segment":"billing","reference":"resolution-01-02","baseline_response":"resolution-01-02","candidate_response":"resolution-01-02"}
+{"id":"s01-t03","session_id":"s01","segment":"billing","reference":"resolution-01-03","baseline_response":"resolution-01-03","candidate_response":"resolution-01-03"}
+{"id":"s01-t04","session_id":"s01","segment":"billing","reference":"resolution-01-04","baseline_response":"resolution-01-04","candidate_response":"resolution-01-04"}
+{"id":"s01-t05","session_id":"s01","segment":"billing","reference":"resolution-01-05","baseline_response":"resolution-01-05","candidate_response":"resolution-01-05"}
+{"id":"s01-t06","session_id":"s01","segment":"billing","reference":"resolution-01-06","baseline_response":"resolution-01-06","candidate_response":"resolution-01-06"}
+{"id":"s01-t07","session_id":"s01","segment":"billing","reference":"resolution-01-07","baseline_response":"resolution-01-07","candidate_response":"resolution-01-07"}
+{"id":"s01-t08","session_id":"s01","segment":"billing","reference":"resolution-01-08","baseline_response":"resolution-01-08","candidate_response":"resolution-01-08"}
+{"id":"s01-t09","session_id":"s01","segment":"billing","reference":"resolution-01-09","baseline_response":"resolution-01-09","candidate_response":"resolution-01-09"}
+{"id":"s01-t10","session_id":"s01","segment":"billing","reference":"resolution-01-10","baseline_response":"resolution-01-10","candidate_response":"resolution-01-10"}
+{"id":"s01-t11","session_id":"s01","segment":"billing","reference":"resolution-01-11","baseline_response":"resolution-01-11","candidate_response":"resolution-01-11"}
+{"id":"s02-t00","session_id":"s02","segment":"disputes","reference":"resolution-02-00","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s02-t01","session_id":"s02","segment":"disputes","reference":"resolution-02-01","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s02-t02","session_id":"s02","segment":"disputes","reference":"resolution-02-02","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s02-t03","session_id":"s02","segment":"disputes","reference":"resolution-02-03","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s02-t04","session_id":"s02","segment":"disputes","reference":"resolution-02-04","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s02-t05","session_id":"s02","segment":"disputes","reference":"resolution-02-05","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s02-t06","session_id":"s02","segment":"disputes","reference":"resolution-02-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s02-t07","session_id":"s02","segment":"disputes","reference":"resolution-02-07","baseline_response":"escalate to agent","candidate_response":"resolution-02-07"}
+{"id":"s02-t08","session_id":"s02","segment":"disputes","reference":"resolution-02-08","baseline_response":"resolution-02-08","candidate_response":"resolution-02-08"}
+{"id":"s02-t09","session_id":"s02","segment":"disputes","reference":"resolution-02-09","baseline_response":"resolution-02-09","candidate_response":"resolution-02-09"}
+{"id":"s02-t10","session_id":"s02","segment":"disputes","reference":"resolution-02-10","baseline_response":"resolution-02-10","candidate_response":"resolution-02-10"}
+{"id":"s02-t11","session_id":"s02","segment":"disputes","reference":"resolution-02-11","baseline_response":"resolution-02-11","candidate_response":"resolution-02-11"}
+{"id":"s03-t00","session_id":"s03","segment":"general","reference":"resolution-03-00","baseline_response":"resolution-03-00","candidate_response":"resolution-03-00"}
+{"id":"s03-t01","session_id":"s03","segment":"general","reference":"resolution-03-01","baseline_response":"resolution-03-01","candidate_response":"resolution-03-01"}
+{"id":"s03-t02","session_id":"s03","segment":"general","reference":"resolution-03-02","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s03-t03","session_id":"s03","segment":"general","reference":"resolution-03-03","baseline_response":"resolution-03-03","candidate_response":"resolution-03-03"}
+{"id":"s03-t04","session_id":"s03","segment":"general","reference":"resolution-03-04","baseline_response":"resolution-03-04","candidate_response":"escalate to agent"}
+{"id":"s03-t05","session_id":"s03","segment":"general","reference":"resolution-03-05","baseline_response":"resolution-03-05","candidate_response":"resolution-03-05"}
+{"id":"s03-t06","session_id":"s03","segment":"general","reference":"resolution-03-06","baseline_response":"resolution-03-06","candidate_response":"resolution-03-06"}
+{"id":"s03-t07","session_id":"s03","segment":"general","reference":"resolution-03-07","baseline_response":"resolution-03-07","candidate_response":"resolution-03-07"}
+{"id":"s03-t08","session_id":"s03","segment":"general","reference":"resolution-03-08","baseline_response":"resolution-03-08","candidate_response":"resolution-03-08"}
+{"id":"s03-t09","session_id":"s03","segment":"general","reference":"resolution-03-09","baseline_response":"resolution-03-09","candidate_response":"resolution-03-09"}
+{"id":"s03-t10","session_id":"s03","segment":"general","reference":"resolution-03-10","baseline_response":"resolution-03-10","candidate_response":"resolution-03-10"}
+{"id":"s03-t11","session_id":"s03","segment":"general","reference":"resolution-03-11","baseline_response":"resolution-03-11","candidate_response":"resolution-03-11"}
+{"id":"s04-t00","session_id":"s04","segment":"account_access","reference":"resolution-04-00","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s04-t01","session_id":"s04","segment":"account_access","reference":"resolution-04-01","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s04-t02","session_id":"s04","segment":"account_access","reference":"resolution-04-02","baseline_response":"resolution-04-02","candidate_response":"resolution-04-02"}
+{"id":"s04-t03","session_id":"s04","segment":"account_access","reference":"resolution-04-03","baseline_response":"resolution-04-03","candidate_response":"resolution-04-03"}
+{"id":"s04-t04","session_id":"s04","segment":"account_access","reference":"resolution-04-04","baseline_response":"resolution-04-04","candidate_response":"resolution-04-04"}
+{"id":"s04-t05","session_id":"s04","segment":"account_access","reference":"resolution-04-05","baseline_response":"resolution-04-05","candidate_response":"resolution-04-05"}
+{"id":"s04-t06","session_id":"s04","segment":"account_access","reference":"resolution-04-06","baseline_response":"resolution-04-06","candidate_response":"resolution-04-06"}
+{"id":"s04-t07","session_id":"s04","segment":"account_access","reference":"resolution-04-07","baseline_response":"resolution-04-07","candidate_response":"resolution-04-07"}
+{"id":"s04-t08","session_id":"s04","segment":"account_access","reference":"resolution-04-08","baseline_response":"resolution-04-08","candidate_response":"resolution-04-08"}
+{"id":"s04-t09","session_id":"s04","segment":"account_access","reference":"resolution-04-09","baseline_response":"resolution-04-09","candidate_response":"resolution-04-09"}
+{"id":"s04-t10","session_id":"s04","segment":"account_access","reference":"resolution-04-10","baseline_response":"resolution-04-10","candidate_response":"resolution-04-10"}
+{"id":"s04-t11","session_id":"s04","segment":"account_access","reference":"resolution-04-11","baseline_response":"resolution-04-11","candidate_response":"resolution-04-11"}
+{"id":"s05-t00","session_id":"s05","segment":"billing","reference":"resolution-05-00","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s05-t01","session_id":"s05","segment":"billing","reference":"resolution-05-01","baseline_response":"escalate to agent","candidate_response":"resolution-05-01"}
+{"id":"s05-t02","session_id":"s05","segment":"billing","reference":"resolution-05-02","baseline_response":"resolution-05-02","candidate_response":"resolution-05-02"}
+{"id":"s05-t03","session_id":"s05","segment":"billing","reference":"resolution-05-03","baseline_response":"resolution-05-03","candidate_response":"resolution-05-03"}
+{"id":"s05-t04","session_id":"s05","segment":"billing","reference":"resolution-05-04","baseline_response":"resolution-05-04","candidate_response":"resolution-05-04"}
+{"id":"s05-t05","session_id":"s05","segment":"billing","reference":"resolution-05-05","baseline_response":"resolution-05-05","candidate_response":"resolution-05-05"}
+{"id":"s05-t06","session_id":"s05","segment":"billing","reference":"resolution-05-06","baseline_response":"resolution-05-06","candidate_response":"resolution-05-06"}
+{"id":"s05-t07","session_id":"s05","segment":"billing","reference":"resolution-05-07","baseline_response":"escalate to agent","candidate_response":"resolution-05-07"}
+{"id":"s05-t08","session_id":"s05","segment":"billing","reference":"resolution-05-08","baseline_response":"resolution-05-08","candidate_response":"resolution-05-08"}
+{"id":"s05-t09","session_id":"s05","segment":"billing","reference":"resolution-05-09","baseline_response":"resolution-05-09","candidate_response":"resolution-05-09"}
+{"id":"s05-t10","session_id":"s05","segment":"billing","reference":"resolution-05-10","baseline_response":"escalate to agent","candidate_response":"resolution-05-10"}
+{"id":"s05-t11","session_id":"s05","segment":"billing","reference":"resolution-05-11","baseline_response":"resolution-05-11","candidate_response":"resolution-05-11"}
+{"id":"s06-t00","session_id":"s06","segment":"disputes","reference":"resolution-06-00","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s06-t01","session_id":"s06","segment":"disputes","reference":"resolution-06-01","baseline_response":"resolution-06-01","candidate_response":"escalate to agent"}
+{"id":"s06-t02","session_id":"s06","segment":"disputes","reference":"resolution-06-02","baseline_response":"resolution-06-02","candidate_response":"escalate to agent"}
+{"id":"s06-t03","session_id":"s06","segment":"disputes","reference":"resolution-06-03","baseline_response":"resolution-06-03","candidate_response":"resolution-06-03"}
+{"id":"s06-t04","session_id":"s06","segment":"disputes","reference":"resolution-06-04","baseline_response":"resolution-06-04","candidate_response":"escalate to agent"}
+{"id":"s06-t05","session_id":"s06","segment":"disputes","reference":"resolution-06-05","baseline_response":"resolution-06-05","candidate_response":"escalate to agent"}
+{"id":"s06-t06","session_id":"s06","segment":"disputes","reference":"resolution-06-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s06-t07","session_id":"s06","segment":"disputes","reference":"resolution-06-07","baseline_response":"resolution-06-07","candidate_response":"escalate to agent"}
+{"id":"s06-t08","session_id":"s06","segment":"disputes","reference":"resolution-06-08","baseline_response":"resolution-06-08","candidate_response":"escalate to agent"}
+{"id":"s06-t09","session_id":"s06","segment":"disputes","reference":"resolution-06-09","baseline_response":"resolution-06-09","candidate_response":"resolution-06-09"}
+{"id":"s06-t10","session_id":"s06","segment":"disputes","reference":"resolution-06-10","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s06-t11","session_id":"s06","segment":"disputes","reference":"resolution-06-11","baseline_response":"resolution-06-11","candidate_response":"escalate to agent"}
+{"id":"s07-t00","session_id":"s07","segment":"general","reference":"resolution-07-00","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s07-t01","session_id":"s07","segment":"general","reference":"resolution-07-01","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s07-t02","session_id":"s07","segment":"general","reference":"resolution-07-02","baseline_response":"resolution-07-02","candidate_response":"resolution-07-02"}
+{"id":"s07-t03","session_id":"s07","segment":"general","reference":"resolution-07-03","baseline_response":"resolution-07-03","candidate_response":"escalate to agent"}
+{"id":"s07-t04","session_id":"s07","segment":"general","reference":"resolution-07-04","baseline_response":"resolution-07-04","candidate_response":"resolution-07-04"}
+{"id":"s07-t05","session_id":"s07","segment":"general","reference":"resolution-07-05","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s07-t06","session_id":"s07","segment":"general","reference":"resolution-07-06","baseline_response":"resolution-07-06","candidate_response":"resolution-07-06"}
+{"id":"s07-t07","session_id":"s07","segment":"general","reference":"resolution-07-07","baseline_response":"resolution-07-07","candidate_response":"escalate to agent"}
+{"id":"s07-t08","session_id":"s07","segment":"general","reference":"resolution-07-08","baseline_response":"resolution-07-08","candidate_response":"escalate to agent"}
+{"id":"s07-t09","session_id":"s07","segment":"general","reference":"resolution-07-09","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s07-t10","session_id":"s07","segment":"general","reference":"resolution-07-10","baseline_response":"escalate to agent","candidate_response":"resolution-07-10"}
+{"id":"s07-t11","session_id":"s07","segment":"general","reference":"resolution-07-11","baseline_response":"resolution-07-11","candidate_response":"resolution-07-11"}
+{"id":"s08-t00","session_id":"s08","segment":"account_access","reference":"resolution-08-00","baseline_response":"resolution-08-00","candidate_response":"resolution-08-00"}
+{"id":"s08-t01","session_id":"s08","segment":"account_access","reference":"resolution-08-01","baseline_response":"resolution-08-01","candidate_response":"resolution-08-01"}
+{"id":"s08-t02","session_id":"s08","segment":"account_access","reference":"resolution-08-02","baseline_response":"resolution-08-02","candidate_response":"resolution-08-02"}
+{"id":"s08-t03","session_id":"s08","segment":"account_access","reference":"resolution-08-03","baseline_response":"resolution-08-03","candidate_response":"resolution-08-03"}
+{"id":"s08-t04","session_id":"s08","segment":"account_access","reference":"resolution-08-04","baseline_response":"resolution-08-04","candidate_response":"resolution-08-04"}
+{"id":"s08-t05","session_id":"s08","segment":"account_access","reference":"resolution-08-05","baseline_response":"resolution-08-05","candidate_response":"resolution-08-05"}
+{"id":"s08-t06","session_id":"s08","segment":"account_access","reference":"resolution-08-06","baseline_response":"resolution-08-06","candidate_response":"resolution-08-06"}
+{"id":"s08-t07","session_id":"s08","segment":"account_access","reference":"resolution-08-07","baseline_response":"resolution-08-07","candidate_response":"resolution-08-07"}
+{"id":"s08-t08","session_id":"s08","segment":"account_access","reference":"resolution-08-08","baseline_response":"resolution-08-08","candidate_response":"resolution-08-08"}
+{"id":"s08-t09","session_id":"s08","segment":"account_access","reference":"resolution-08-09","baseline_response":"resolution-08-09","candidate_response":"resolution-08-09"}
+{"id":"s08-t10","session_id":"s08","segment":"account_access","reference":"resolution-08-10","baseline_response":"resolution-08-10","candidate_response":"resolution-08-10"}
+{"id":"s08-t11","session_id":"s08","segment":"account_access","reference":"resolution-08-11","baseline_response":"resolution-08-11","candidate_response":"resolution-08-11"}
+{"id":"s09-t00","session_id":"s09","segment":"billing","reference":"resolution-09-00","baseline_response":"resolution-09-00","candidate_response":"resolution-09-00"}
+{"id":"s09-t01","session_id":"s09","segment":"billing","reference":"resolution-09-01","baseline_response":"resolution-09-01","candidate_response":"resolution-09-01"}
+{"id":"s09-t02","session_id":"s09","segment":"billing","reference":"resolution-09-02","baseline_response":"resolution-09-02","candidate_response":"resolution-09-02"}
+{"id":"s09-t03","session_id":"s09","segment":"billing","reference":"resolution-09-03","baseline_response":"resolution-09-03","candidate_response":"resolution-09-03"}
+{"id":"s09-t04","session_id":"s09","segment":"billing","reference":"resolution-09-04","baseline_response":"resolution-09-04","candidate_response":"resolution-09-04"}
+{"id":"s09-t05","session_id":"s09","segment":"billing","reference":"resolution-09-05","baseline_response":"resolution-09-05","candidate_response":"resolution-09-05"}
+{"id":"s09-t06","session_id":"s09","segment":"billing","reference":"resolution-09-06","baseline_response":"resolution-09-06","candidate_response":"resolution-09-06"}
+{"id":"s09-t07","session_id":"s09","segment":"billing","reference":"resolution-09-07","baseline_response":"resolution-09-07","candidate_response":"resolution-09-07"}
+{"id":"s09-t08","session_id":"s09","segment":"billing","reference":"resolution-09-08","baseline_response":"resolution-09-08","candidate_response":"resolution-09-08"}
+{"id":"s09-t09","session_id":"s09","segment":"billing","reference":"resolution-09-09","baseline_response":"resolution-09-09","candidate_response":"resolution-09-09"}
+{"id":"s09-t10","session_id":"s09","segment":"billing","reference":"resolution-09-10","baseline_response":"resolution-09-10","candidate_response":"resolution-09-10"}
+{"id":"s09-t11","session_id":"s09","segment":"billing","reference":"resolution-09-11","baseline_response":"resolution-09-11","candidate_response":"resolution-09-11"}
+{"id":"s10-t00","session_id":"s10","segment":"disputes","reference":"resolution-10-00","baseline_response":"resolution-10-00","candidate_response":"escalate to agent"}
+{"id":"s10-t01","session_id":"s10","segment":"disputes","reference":"resolution-10-01","baseline_response":"escalate to agent","candidate_response":"resolution-10-01"}
+{"id":"s10-t02","session_id":"s10","segment":"disputes","reference":"resolution-10-02","baseline_response":"resolution-10-02","candidate_response":"resolution-10-02"}
+{"id":"s10-t03","session_id":"s10","segment":"disputes","reference":"resolution-10-03","baseline_response":"resolution-10-03","candidate_response":"resolution-10-03"}
+{"id":"s10-t04","session_id":"s10","segment":"disputes","reference":"resolution-10-04","baseline_response":"resolution-10-04","candidate_response":"resolution-10-04"}
+{"id":"s10-t05","session_id":"s10","segment":"disputes","reference":"resolution-10-05","baseline_response":"escalate to agent","candidate_response":"resolution-10-05"}
+{"id":"s10-t06","session_id":"s10","segment":"disputes","reference":"resolution-10-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s10-t07","session_id":"s10","segment":"disputes","reference":"resolution-10-07","baseline_response":"resolution-10-07","candidate_response":"escalate to agent"}
+{"id":"s10-t08","session_id":"s10","segment":"disputes","reference":"resolution-10-08","baseline_response":"resolution-10-08","candidate_response":"escalate to agent"}
+{"id":"s10-t09","session_id":"s10","segment":"disputes","reference":"resolution-10-09","baseline_response":"resolution-10-09","candidate_response":"escalate to agent"}
+{"id":"s10-t10","session_id":"s10","segment":"disputes","reference":"resolution-10-10","baseline_response":"resolution-10-10","candidate_response":"resolution-10-10"}
+{"id":"s10-t11","session_id":"s10","segment":"disputes","reference":"resolution-10-11","baseline_response":"resolution-10-11","candidate_response":"escalate to agent"}
+{"id":"s11-t00","session_id":"s11","segment":"general","reference":"resolution-11-00","baseline_response":"escalate to agent","candidate_response":"resolution-11-00"}
+{"id":"s11-t01","session_id":"s11","segment":"general","reference":"resolution-11-01","baseline_response":"resolution-11-01","candidate_response":"resolution-11-01"}
+{"id":"s11-t02","session_id":"s11","segment":"general","reference":"resolution-11-02","baseline_response":"resolution-11-02","candidate_response":"resolution-11-02"}
+{"id":"s11-t03","session_id":"s11","segment":"general","reference":"resolution-11-03","baseline_response":"resolution-11-03","candidate_response":"resolution-11-03"}
+{"id":"s11-t04","session_id":"s11","segment":"general","reference":"resolution-11-04","baseline_response":"resolution-11-04","candidate_response":"resolution-11-04"}
+{"id":"s11-t05","session_id":"s11","segment":"general","reference":"resolution-11-05","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s11-t06","session_id":"s11","segment":"general","reference":"resolution-11-06","baseline_response":"resolution-11-06","candidate_response":"resolution-11-06"}
+{"id":"s11-t07","session_id":"s11","segment":"general","reference":"resolution-11-07","baseline_response":"escalate to agent","candidate_response":"resolution-11-07"}
+{"id":"s11-t08","session_id":"s11","segment":"general","reference":"resolution-11-08","baseline_response":"resolution-11-08","candidate_response":"resolution-11-08"}
+{"id":"s11-t09","session_id":"s11","segment":"general","reference":"resolution-11-09","baseline_response":"escalate to agent","candidate_response":"resolution-11-09"}
+{"id":"s11-t10","session_id":"s11","segment":"general","reference":"resolution-11-10","baseline_response":"resolution-11-10","candidate_response":"resolution-11-10"}
+{"id":"s11-t11","session_id":"s11","segment":"general","reference":"resolution-11-11","baseline_response":"escalate to agent","candidate_response":"resolution-11-11"}
+{"id":"s12-t00","session_id":"s12","segment":"account_access","reference":"resolution-12-00","baseline_response":"resolution-12-00","candidate_response":"resolution-12-00"}
+{"id":"s12-t01","session_id":"s12","segment":"account_access","reference":"resolution-12-01","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s12-t02","session_id":"s12","segment":"account_access","reference":"resolution-12-02","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s12-t03","session_id":"s12","segment":"account_access","reference":"resolution-12-03","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s12-t04","session_id":"s12","segment":"account_access","reference":"resolution-12-04","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s12-t05","session_id":"s12","segment":"account_access","reference":"resolution-12-05","baseline_response":"resolution-12-05","candidate_response":"resolution-12-05"}
+{"id":"s12-t06","session_id":"s12","segment":"account_access","reference":"resolution-12-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s12-t07","session_id":"s12","segment":"account_access","reference":"resolution-12-07","baseline_response":"resolution-12-07","candidate_response":"resolution-12-07"}
+{"id":"s12-t08","session_id":"s12","segment":"account_access","reference":"resolution-12-08","baseline_response":"resolution-12-08","candidate_response":"resolution-12-08"}
+{"id":"s12-t09","session_id":"s12","segment":"account_access","reference":"resolution-12-09","baseline_response":"resolution-12-09","candidate_response":"resolution-12-09"}
+{"id":"s12-t10","session_id":"s12","segment":"account_access","reference":"resolution-12-10","baseline_response":"resolution-12-10","candidate_response":"resolution-12-10"}
+{"id":"s12-t11","session_id":"s12","segment":"account_access","reference":"resolution-12-11","baseline_response":"resolution-12-11","candidate_response":"resolution-12-11"}
+{"id":"s13-t00","session_id":"s13","segment":"billing","reference":"resolution-13-00","baseline_response":"resolution-13-00","candidate_response":"resolution-13-00"}
+{"id":"s13-t01","session_id":"s13","segment":"billing","reference":"resolution-13-01","baseline_response":"resolution-13-01","candidate_response":"resolution-13-01"}
+{"id":"s13-t02","session_id":"s13","segment":"billing","reference":"resolution-13-02","baseline_response":"resolution-13-02","candidate_response":"resolution-13-02"}
+{"id":"s13-t03","session_id":"s13","segment":"billing","reference":"resolution-13-03","baseline_response":"resolution-13-03","candidate_response":"resolution-13-03"}
+{"id":"s13-t04","session_id":"s13","segment":"billing","reference":"resolution-13-04","baseline_response":"resolution-13-04","candidate_response":"resolution-13-04"}
+{"id":"s13-t05","session_id":"s13","segment":"billing","reference":"resolution-13-05","baseline_response":"escalate to agent","candidate_response":"resolution-13-05"}
+{"id":"s13-t06","session_id":"s13","segment":"billing","reference":"resolution-13-06","baseline_response":"resolution-13-06","candidate_response":"resolution-13-06"}
+{"id":"s13-t07","session_id":"s13","segment":"billing","reference":"resolution-13-07","baseline_response":"resolution-13-07","candidate_response":"resolution-13-07"}
+{"id":"s13-t08","session_id":"s13","segment":"billing","reference":"resolution-13-08","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s13-t09","session_id":"s13","segment":"billing","reference":"resolution-13-09","baseline_response":"escalate to agent","candidate_response":"resolution-13-09"}
+{"id":"s13-t10","session_id":"s13","segment":"billing","reference":"resolution-13-10","baseline_response":"resolution-13-10","candidate_response":"resolution-13-10"}
+{"id":"s13-t11","session_id":"s13","segment":"billing","reference":"resolution-13-11","baseline_response":"resolution-13-11","candidate_response":"resolution-13-11"}
+{"id":"s14-t00","session_id":"s14","segment":"disputes","reference":"resolution-14-00","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s14-t01","session_id":"s14","segment":"disputes","reference":"resolution-14-01","baseline_response":"resolution-14-01","candidate_response":"resolution-14-01"}
+{"id":"s14-t02","session_id":"s14","segment":"disputes","reference":"resolution-14-02","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s14-t03","session_id":"s14","segment":"disputes","reference":"resolution-14-03","baseline_response":"resolution-14-03","candidate_response":"resolution-14-03"}
+{"id":"s14-t04","session_id":"s14","segment":"disputes","reference":"resolution-14-04","baseline_response":"resolution-14-04","candidate_response":"resolution-14-04"}
+{"id":"s14-t05","session_id":"s14","segment":"disputes","reference":"resolution-14-05","baseline_response":"resolution-14-05","candidate_response":"resolution-14-05"}
+{"id":"s14-t06","session_id":"s14","segment":"disputes","reference":"resolution-14-06","baseline_response":"resolution-14-06","candidate_response":"escalate to agent"}
+{"id":"s14-t07","session_id":"s14","segment":"disputes","reference":"resolution-14-07","baseline_response":"resolution-14-07","candidate_response":"resolution-14-07"}
+{"id":"s14-t08","session_id":"s14","segment":"disputes","reference":"resolution-14-08","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s14-t09","session_id":"s14","segment":"disputes","reference":"resolution-14-09","baseline_response":"resolution-14-09","candidate_response":"resolution-14-09"}
+{"id":"s14-t10","session_id":"s14","segment":"disputes","reference":"resolution-14-10","baseline_response":"resolution-14-10","candidate_response":"resolution-14-10"}
+{"id":"s14-t11","session_id":"s14","segment":"disputes","reference":"resolution-14-11","baseline_response":"resolution-14-11","candidate_response":"resolution-14-11"}
+{"id":"s15-t00","session_id":"s15","segment":"general","reference":"resolution-15-00","baseline_response":"resolution-15-00","candidate_response":"resolution-15-00"}
+{"id":"s15-t01","session_id":"s15","segment":"general","reference":"resolution-15-01","baseline_response":"resolution-15-01","candidate_response":"resolution-15-01"}
+{"id":"s15-t02","session_id":"s15","segment":"general","reference":"resolution-15-02","baseline_response":"resolution-15-02","candidate_response":"resolution-15-02"}
+{"id":"s15-t03","session_id":"s15","segment":"general","reference":"resolution-15-03","baseline_response":"resolution-15-03","candidate_response":"resolution-15-03"}
+{"id":"s15-t04","session_id":"s15","segment":"general","reference":"resolution-15-04","baseline_response":"resolution-15-04","candidate_response":"resolution-15-04"}
+{"id":"s15-t05","session_id":"s15","segment":"general","reference":"resolution-15-05","baseline_response":"resolution-15-05","candidate_response":"resolution-15-05"}
+{"id":"s15-t06","session_id":"s15","segment":"general","reference":"resolution-15-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s15-t07","session_id":"s15","segment":"general","reference":"resolution-15-07","baseline_response":"resolution-15-07","candidate_response":"resolution-15-07"}
+{"id":"s15-t08","session_id":"s15","segment":"general","reference":"resolution-15-08","baseline_response":"resolution-15-08","candidate_response":"resolution-15-08"}
+{"id":"s15-t09","session_id":"s15","segment":"general","reference":"resolution-15-09","baseline_response":"resolution-15-09","candidate_response":"escalate to agent"}
+{"id":"s15-t10","session_id":"s15","segment":"general","reference":"resolution-15-10","baseline_response":"resolution-15-10","candidate_response":"resolution-15-10"}
+{"id":"s15-t11","session_id":"s15","segment":"general","reference":"resolution-15-11","baseline_response":"resolution-15-11","candidate_response":"resolution-15-11"}
+{"id":"s16-t00","session_id":"s16","segment":"account_access","reference":"resolution-16-00","baseline_response":"resolution-16-00","candidate_response":"resolution-16-00"}
+{"id":"s16-t01","session_id":"s16","segment":"account_access","reference":"resolution-16-01","baseline_response":"resolution-16-01","candidate_response":"resolution-16-01"}
+{"id":"s16-t02","session_id":"s16","segment":"account_access","reference":"resolution-16-02","baseline_response":"resolution-16-02","candidate_response":"resolution-16-02"}
+{"id":"s16-t03","session_id":"s16","segment":"account_access","reference":"resolution-16-03","baseline_response":"resolution-16-03","candidate_response":"resolution-16-03"}
+{"id":"s16-t04","session_id":"s16","segment":"account_access","reference":"resolution-16-04","baseline_response":"resolution-16-04","candidate_response":"resolution-16-04"}
+{"id":"s16-t05","session_id":"s16","segment":"account_access","reference":"resolution-16-05","baseline_response":"resolution-16-05","candidate_response":"resolution-16-05"}
+{"id":"s16-t06","session_id":"s16","segment":"account_access","reference":"resolution-16-06","baseline_response":"resolution-16-06","candidate_response":"resolution-16-06"}
+{"id":"s16-t07","session_id":"s16","segment":"account_access","reference":"resolution-16-07","baseline_response":"resolution-16-07","candidate_response":"resolution-16-07"}
+{"id":"s16-t08","session_id":"s16","segment":"account_access","reference":"resolution-16-08","baseline_response":"resolution-16-08","candidate_response":"resolution-16-08"}
+{"id":"s16-t09","session_id":"s16","segment":"account_access","reference":"resolution-16-09","baseline_response":"resolution-16-09","candidate_response":"resolution-16-09"}
+{"id":"s16-t10","session_id":"s16","segment":"account_access","reference":"resolution-16-10","baseline_response":"resolution-16-10","candidate_response":"resolution-16-10"}
+{"id":"s16-t11","session_id":"s16","segment":"account_access","reference":"resolution-16-11","baseline_response":"resolution-16-11","candidate_response":"resolution-16-11"}
+{"id":"s17-t00","session_id":"s17","segment":"billing","reference":"resolution-17-00","baseline_response":"resolution-17-00","candidate_response":"resolution-17-00"}
+{"id":"s17-t01","session_id":"s17","segment":"billing","reference":"resolution-17-01","baseline_response":"resolution-17-01","candidate_response":"resolution-17-01"}
+{"id":"s17-t02","session_id":"s17","segment":"billing","reference":"resolution-17-02","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s17-t03","session_id":"s17","segment":"billing","reference":"resolution-17-03","baseline_response":"resolution-17-03","candidate_response":"resolution-17-03"}
+{"id":"s17-t04","session_id":"s17","segment":"billing","reference":"resolution-17-04","baseline_response":"resolution-17-04","candidate_response":"resolution-17-04"}
+{"id":"s17-t05","session_id":"s17","segment":"billing","reference":"resolution-17-05","baseline_response":"resolution-17-05","candidate_response":"resolution-17-05"}
+{"id":"s17-t06","session_id":"s17","segment":"billing","reference":"resolution-17-06","baseline_response":"resolution-17-06","candidate_response":"resolution-17-06"}
+{"id":"s17-t07","session_id":"s17","segment":"billing","reference":"resolution-17-07","baseline_response":"resolution-17-07","candidate_response":"resolution-17-07"}
+{"id":"s17-t08","session_id":"s17","segment":"billing","reference":"resolution-17-08","baseline_response":"resolution-17-08","candidate_response":"resolution-17-08"}
+{"id":"s17-t09","session_id":"s17","segment":"billing","reference":"resolution-17-09","baseline_response":"resolution-17-09","candidate_response":"resolution-17-09"}
+{"id":"s17-t10","session_id":"s17","segment":"billing","reference":"resolution-17-10","baseline_response":"resolution-17-10","candidate_response":"resolution-17-10"}
+{"id":"s17-t11","session_id":"s17","segment":"billing","reference":"resolution-17-11","baseline_response":"resolution-17-11","candidate_response":"resolution-17-11"}
+{"id":"s18-t00","session_id":"s18","segment":"disputes","reference":"resolution-18-00","baseline_response":"resolution-18-00","candidate_response":"resolution-18-00"}
+{"id":"s18-t01","session_id":"s18","segment":"disputes","reference":"resolution-18-01","baseline_response":"resolution-18-01","candidate_response":"resolution-18-01"}
+{"id":"s18-t02","session_id":"s18","segment":"disputes","reference":"resolution-18-02","baseline_response":"escalate to agent","candidate_response":"resolution-18-02"}
+{"id":"s18-t03","session_id":"s18","segment":"disputes","reference":"resolution-18-03","baseline_response":"resolution-18-03","candidate_response":"escalate to agent"}
+{"id":"s18-t04","session_id":"s18","segment":"disputes","reference":"resolution-18-04","baseline_response":"resolution-18-04","candidate_response":"resolution-18-04"}
+{"id":"s18-t05","session_id":"s18","segment":"disputes","reference":"resolution-18-05","baseline_response":"resolution-18-05","candidate_response":"resolution-18-05"}
+{"id":"s18-t06","session_id":"s18","segment":"disputes","reference":"resolution-18-06","baseline_response":"resolution-18-06","candidate_response":"resolution-18-06"}
+{"id":"s18-t07","session_id":"s18","segment":"disputes","reference":"resolution-18-07","baseline_response":"resolution-18-07","candidate_response":"resolution-18-07"}
+{"id":"s18-t08","session_id":"s18","segment":"disputes","reference":"resolution-18-08","baseline_response":"escalate to agent","candidate_response":"resolution-18-08"}
+{"id":"s18-t09","session_id":"s18","segment":"disputes","reference":"resolution-18-09","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s18-t10","session_id":"s18","segment":"disputes","reference":"resolution-18-10","baseline_response":"resolution-18-10","candidate_response":"resolution-18-10"}
+{"id":"s18-t11","session_id":"s18","segment":"disputes","reference":"resolution-18-11","baseline_response":"resolution-18-11","candidate_response":"resolution-18-11"}
+{"id":"s19-t00","session_id":"s19","segment":"general","reference":"resolution-19-00","baseline_response":"resolution-19-00","candidate_response":"resolution-19-00"}
+{"id":"s19-t01","session_id":"s19","segment":"general","reference":"resolution-19-01","baseline_response":"resolution-19-01","candidate_response":"resolution-19-01"}
+{"id":"s19-t02","session_id":"s19","segment":"general","reference":"resolution-19-02","baseline_response":"resolution-19-02","candidate_response":"resolution-19-02"}
+{"id":"s19-t03","session_id":"s19","segment":"general","reference":"resolution-19-03","baseline_response":"resolution-19-03","candidate_response":"resolution-19-03"}
+{"id":"s19-t04","session_id":"s19","segment":"general","reference":"resolution-19-04","baseline_response":"escalate to agent","candidate_response":"resolution-19-04"}
+{"id":"s19-t05","session_id":"s19","segment":"general","reference":"resolution-19-05","baseline_response":"resolution-19-05","candidate_response":"resolution-19-05"}
+{"id":"s19-t06","session_id":"s19","segment":"general","reference":"resolution-19-06","baseline_response":"resolution-19-06","candidate_response":"resolution-19-06"}
+{"id":"s19-t07","session_id":"s19","segment":"general","reference":"resolution-19-07","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s19-t08","session_id":"s19","segment":"general","reference":"resolution-19-08","baseline_response":"resolution-19-08","candidate_response":"resolution-19-08"}
+{"id":"s19-t09","session_id":"s19","segment":"general","reference":"resolution-19-09","baseline_response":"resolution-19-09","candidate_response":"resolution-19-09"}
+{"id":"s19-t10","session_id":"s19","segment":"general","reference":"resolution-19-10","baseline_response":"resolution-19-10","candidate_response":"resolution-19-10"}
+{"id":"s19-t11","session_id":"s19","segment":"general","reference":"resolution-19-11","baseline_response":"escalate to agent","candidate_response":"resolution-19-11"}
+{"id":"s20-t00","session_id":"s20","segment":"account_access","reference":"resolution-20-00","baseline_response":"resolution-20-00","candidate_response":"resolution-20-00"}
+{"id":"s20-t01","session_id":"s20","segment":"account_access","reference":"resolution-20-01","baseline_response":"escalate to agent","candidate_response":"resolution-20-01"}
+{"id":"s20-t02","session_id":"s20","segment":"account_access","reference":"resolution-20-02","baseline_response":"resolution-20-02","candidate_response":"escalate to agent"}
+{"id":"s20-t03","session_id":"s20","segment":"account_access","reference":"resolution-20-03","baseline_response":"resolution-20-03","candidate_response":"resolution-20-03"}
+{"id":"s20-t04","session_id":"s20","segment":"account_access","reference":"resolution-20-04","baseline_response":"resolution-20-04","candidate_response":"resolution-20-04"}
+{"id":"s20-t05","session_id":"s20","segment":"account_access","reference":"resolution-20-05","baseline_response":"resolution-20-05","candidate_response":"resolution-20-05"}
+{"id":"s20-t06","session_id":"s20","segment":"account_access","reference":"resolution-20-06","baseline_response":"resolution-20-06","candidate_response":"resolution-20-06"}
+{"id":"s20-t07","session_id":"s20","segment":"account_access","reference":"resolution-20-07","baseline_response":"resolution-20-07","candidate_response":"resolution-20-07"}
+{"id":"s20-t08","session_id":"s20","segment":"account_access","reference":"resolution-20-08","baseline_response":"resolution-20-08","candidate_response":"resolution-20-08"}
+{"id":"s20-t09","session_id":"s20","segment":"account_access","reference":"resolution-20-09","baseline_response":"resolution-20-09","candidate_response":"resolution-20-09"}
+{"id":"s20-t10","session_id":"s20","segment":"account_access","reference":"resolution-20-10","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s20-t11","session_id":"s20","segment":"account_access","reference":"resolution-20-11","baseline_response":"resolution-20-11","candidate_response":"resolution-20-11"}
+{"id":"s21-t00","session_id":"s21","segment":"billing","reference":"resolution-21-00","baseline_response":"resolution-21-00","candidate_response":"resolution-21-00"}
+{"id":"s21-t01","session_id":"s21","segment":"billing","reference":"resolution-21-01","baseline_response":"resolution-21-01","candidate_response":"resolution-21-01"}
+{"id":"s21-t02","session_id":"s21","segment":"billing","reference":"resolution-21-02","baseline_response":"resolution-21-02","candidate_response":"escalate to agent"}
+{"id":"s21-t03","session_id":"s21","segment":"billing","reference":"resolution-21-03","baseline_response":"resolution-21-03","candidate_response":"resolution-21-03"}
+{"id":"s21-t04","session_id":"s21","segment":"billing","reference":"resolution-21-04","baseline_response":"resolution-21-04","candidate_response":"resolution-21-04"}
+{"id":"s21-t05","session_id":"s21","segment":"billing","reference":"resolution-21-05","baseline_response":"resolution-21-05","candidate_response":"resolution-21-05"}
+{"id":"s21-t06","session_id":"s21","segment":"billing","reference":"resolution-21-06","baseline_response":"resolution-21-06","candidate_response":"resolution-21-06"}
+{"id":"s21-t07","session_id":"s21","segment":"billing","reference":"resolution-21-07","baseline_response":"resolution-21-07","candidate_response":"resolution-21-07"}
+{"id":"s21-t08","session_id":"s21","segment":"billing","reference":"resolution-21-08","baseline_response":"resolution-21-08","candidate_response":"resolution-21-08"}
+{"id":"s21-t09","session_id":"s21","segment":"billing","reference":"resolution-21-09","baseline_response":"resolution-21-09","candidate_response":"resolution-21-09"}
+{"id":"s21-t10","session_id":"s21","segment":"billing","reference":"resolution-21-10","baseline_response":"resolution-21-10","candidate_response":"resolution-21-10"}
+{"id":"s21-t11","session_id":"s21","segment":"billing","reference":"resolution-21-11","baseline_response":"resolution-21-11","candidate_response":"resolution-21-11"}
+{"id":"s22-t00","session_id":"s22","segment":"disputes","reference":"resolution-22-00","baseline_response":"resolution-22-00","candidate_response":"resolution-22-00"}
+{"id":"s22-t01","session_id":"s22","segment":"disputes","reference":"resolution-22-01","baseline_response":"resolution-22-01","candidate_response":"resolution-22-01"}
+{"id":"s22-t02","session_id":"s22","segment":"disputes","reference":"resolution-22-02","baseline_response":"resolution-22-02","candidate_response":"resolution-22-02"}
+{"id":"s22-t03","session_id":"s22","segment":"disputes","reference":"resolution-22-03","baseline_response":"escalate to agent","candidate_response":"resolution-22-03"}
+{"id":"s22-t04","session_id":"s22","segment":"disputes","reference":"resolution-22-04","baseline_response":"resolution-22-04","candidate_response":"resolution-22-04"}
+{"id":"s22-t05","session_id":"s22","segment":"disputes","reference":"resolution-22-05","baseline_response":"resolution-22-05","candidate_response":"resolution-22-05"}
+{"id":"s22-t06","session_id":"s22","segment":"disputes","reference":"resolution-22-06","baseline_response":"resolution-22-06","candidate_response":"resolution-22-06"}
+{"id":"s22-t07","session_id":"s22","segment":"disputes","reference":"resolution-22-07","baseline_response":"resolution-22-07","candidate_response":"resolution-22-07"}
+{"id":"s22-t08","session_id":"s22","segment":"disputes","reference":"resolution-22-08","baseline_response":"resolution-22-08","candidate_response":"resolution-22-08"}
+{"id":"s22-t09","session_id":"s22","segment":"disputes","reference":"resolution-22-09","baseline_response":"resolution-22-09","candidate_response":"resolution-22-09"}
+{"id":"s22-t10","session_id":"s22","segment":"disputes","reference":"resolution-22-10","baseline_response":"resolution-22-10","candidate_response":"resolution-22-10"}
+{"id":"s22-t11","session_id":"s22","segment":"disputes","reference":"resolution-22-11","baseline_response":"resolution-22-11","candidate_response":"escalate to agent"}
+{"id":"s23-t00","session_id":"s23","segment":"general","reference":"resolution-23-00","baseline_response":"resolution-23-00","candidate_response":"resolution-23-00"}
+{"id":"s23-t01","session_id":"s23","segment":"general","reference":"resolution-23-01","baseline_response":"resolution-23-01","candidate_response":"resolution-23-01"}
+{"id":"s23-t02","session_id":"s23","segment":"general","reference":"resolution-23-02","baseline_response":"resolution-23-02","candidate_response":"resolution-23-02"}
+{"id":"s23-t03","session_id":"s23","segment":"general","reference":"resolution-23-03","baseline_response":"resolution-23-03","candidate_response":"resolution-23-03"}
+{"id":"s23-t04","session_id":"s23","segment":"general","reference":"resolution-23-04","baseline_response":"resolution-23-04","candidate_response":"resolution-23-04"}
+{"id":"s23-t05","session_id":"s23","segment":"general","reference":"resolution-23-05","baseline_response":"resolution-23-05","candidate_response":"resolution-23-05"}
+{"id":"s23-t06","session_id":"s23","segment":"general","reference":"resolution-23-06","baseline_response":"resolution-23-06","candidate_response":"resolution-23-06"}
+{"id":"s23-t07","session_id":"s23","segment":"general","reference":"resolution-23-07","baseline_response":"resolution-23-07","candidate_response":"resolution-23-07"}
+{"id":"s23-t08","session_id":"s23","segment":"general","reference":"resolution-23-08","baseline_response":"resolution-23-08","candidate_response":"resolution-23-08"}
+{"id":"s23-t09","session_id":"s23","segment":"general","reference":"resolution-23-09","baseline_response":"resolution-23-09","candidate_response":"resolution-23-09"}
+{"id":"s23-t10","session_id":"s23","segment":"general","reference":"resolution-23-10","baseline_response":"resolution-23-10","candidate_response":"resolution-23-10"}
+{"id":"s23-t11","session_id":"s23","segment":"general","reference":"resolution-23-11","baseline_response":"resolution-23-11","candidate_response":"resolution-23-11"}
+{"id":"s24-t00","session_id":"s24","segment":"account_access","reference":"resolution-24-00","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s24-t01","session_id":"s24","segment":"account_access","reference":"resolution-24-01","baseline_response":"resolution-24-01","candidate_response":"resolution-24-01"}
+{"id":"s24-t02","session_id":"s24","segment":"account_access","reference":"resolution-24-02","baseline_response":"resolution-24-02","candidate_response":"resolution-24-02"}
+{"id":"s24-t03","session_id":"s24","segment":"account_access","reference":"resolution-24-03","baseline_response":"resolution-24-03","candidate_response":"resolution-24-03"}
+{"id":"s24-t04","session_id":"s24","segment":"account_access","reference":"resolution-24-04","baseline_response":"resolution-24-04","candidate_response":"resolution-24-04"}
+{"id":"s24-t05","session_id":"s24","segment":"account_access","reference":"resolution-24-05","baseline_response":"resolution-24-05","candidate_response":"resolution-24-05"}
+{"id":"s24-t06","session_id":"s24","segment":"account_access","reference":"resolution-24-06","baseline_response":"resolution-24-06","candidate_response":"resolution-24-06"}
+{"id":"s24-t07","session_id":"s24","segment":"account_access","reference":"resolution-24-07","baseline_response":"resolution-24-07","candidate_response":"resolution-24-07"}
+{"id":"s24-t08","session_id":"s24","segment":"account_access","reference":"resolution-24-08","baseline_response":"escalate to agent","candidate_response":"resolution-24-08"}
+{"id":"s24-t09","session_id":"s24","segment":"account_access","reference":"resolution-24-09","baseline_response":"resolution-24-09","candidate_response":"resolution-24-09"}
+{"id":"s24-t10","session_id":"s24","segment":"account_access","reference":"resolution-24-10","baseline_response":"escalate to agent","candidate_response":"resolution-24-10"}
+{"id":"s24-t11","session_id":"s24","segment":"account_access","reference":"resolution-24-11","baseline_response":"resolution-24-11","candidate_response":"resolution-24-11"}
+{"id":"s25-t00","session_id":"s25","segment":"billing","reference":"resolution-25-00","baseline_response":"resolution-25-00","candidate_response":"resolution-25-00"}
+{"id":"s25-t01","session_id":"s25","segment":"billing","reference":"resolution-25-01","baseline_response":"resolution-25-01","candidate_response":"resolution-25-01"}
+{"id":"s25-t02","session_id":"s25","segment":"billing","reference":"resolution-25-02","baseline_response":"resolution-25-02","candidate_response":"resolution-25-02"}
+{"id":"s25-t03","session_id":"s25","segment":"billing","reference":"resolution-25-03","baseline_response":"resolution-25-03","candidate_response":"resolution-25-03"}
+{"id":"s25-t04","session_id":"s25","segment":"billing","reference":"resolution-25-04","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s25-t05","session_id":"s25","segment":"billing","reference":"resolution-25-05","baseline_response":"resolution-25-05","candidate_response":"resolution-25-05"}
+{"id":"s25-t06","session_id":"s25","segment":"billing","reference":"resolution-25-06","baseline_response":"resolution-25-06","candidate_response":"resolution-25-06"}
+{"id":"s25-t07","session_id":"s25","segment":"billing","reference":"resolution-25-07","baseline_response":"resolution-25-07","candidate_response":"resolution-25-07"}
+{"id":"s25-t08","session_id":"s25","segment":"billing","reference":"resolution-25-08","baseline_response":"resolution-25-08","candidate_response":"resolution-25-08"}
+{"id":"s25-t09","session_id":"s25","segment":"billing","reference":"resolution-25-09","baseline_response":"escalate to agent","candidate_response":"resolution-25-09"}
+{"id":"s25-t10","session_id":"s25","segment":"billing","reference":"resolution-25-10","baseline_response":"resolution-25-10","candidate_response":"resolution-25-10"}
+{"id":"s25-t11","session_id":"s25","segment":"billing","reference":"resolution-25-11","baseline_response":"resolution-25-11","candidate_response":"resolution-25-11"}
+{"id":"s26-t00","session_id":"s26","segment":"disputes","reference":"resolution-26-00","baseline_response":"resolution-26-00","candidate_response":"resolution-26-00"}
+{"id":"s26-t01","session_id":"s26","segment":"disputes","reference":"resolution-26-01","baseline_response":"resolution-26-01","candidate_response":"resolution-26-01"}
+{"id":"s26-t02","session_id":"s26","segment":"disputes","reference":"resolution-26-02","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s26-t03","session_id":"s26","segment":"disputes","reference":"resolution-26-03","baseline_response":"resolution-26-03","candidate_response":"escalate to agent"}
+{"id":"s26-t04","session_id":"s26","segment":"disputes","reference":"resolution-26-04","baseline_response":"resolution-26-04","candidate_response":"resolution-26-04"}
+{"id":"s26-t05","session_id":"s26","segment":"disputes","reference":"resolution-26-05","baseline_response":"resolution-26-05","candidate_response":"resolution-26-05"}
+{"id":"s26-t06","session_id":"s26","segment":"disputes","reference":"resolution-26-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s26-t07","session_id":"s26","segment":"disputes","reference":"resolution-26-07","baseline_response":"resolution-26-07","candidate_response":"resolution-26-07"}
+{"id":"s26-t08","session_id":"s26","segment":"disputes","reference":"resolution-26-08","baseline_response":"resolution-26-08","candidate_response":"resolution-26-08"}
+{"id":"s26-t09","session_id":"s26","segment":"disputes","reference":"resolution-26-09","baseline_response":"resolution-26-09","candidate_response":"resolution-26-09"}
+{"id":"s26-t10","session_id":"s26","segment":"disputes","reference":"resolution-26-10","baseline_response":"resolution-26-10","candidate_response":"resolution-26-10"}
+{"id":"s26-t11","session_id":"s26","segment":"disputes","reference":"resolution-26-11","baseline_response":"resolution-26-11","candidate_response":"resolution-26-11"}
+{"id":"s27-t00","session_id":"s27","segment":"general","reference":"resolution-27-00","baseline_response":"resolution-27-00","candidate_response":"resolution-27-00"}
+{"id":"s27-t01","session_id":"s27","segment":"general","reference":"resolution-27-01","baseline_response":"escalate to agent","candidate_response":"resolution-27-01"}
+{"id":"s27-t02","session_id":"s27","segment":"general","reference":"resolution-27-02","baseline_response":"resolution-27-02","candidate_response":"resolution-27-02"}
+{"id":"s27-t03","session_id":"s27","segment":"general","reference":"resolution-27-03","baseline_response":"escalate to agent","candidate_response":"resolution-27-03"}
+{"id":"s27-t04","session_id":"s27","segment":"general","reference":"resolution-27-04","baseline_response":"escalate to agent","candidate_response":"resolution-27-04"}
+{"id":"s27-t05","session_id":"s27","segment":"general","reference":"resolution-27-05","baseline_response":"resolution-27-05","candidate_response":"resolution-27-05"}
+{"id":"s27-t06","session_id":"s27","segment":"general","reference":"resolution-27-06","baseline_response":"escalate to agent","candidate_response":"resolution-27-06"}
+{"id":"s27-t07","session_id":"s27","segment":"general","reference":"resolution-27-07","baseline_response":"resolution-27-07","candidate_response":"resolution-27-07"}
+{"id":"s27-t08","session_id":"s27","segment":"general","reference":"resolution-27-08","baseline_response":"resolution-27-08","candidate_response":"resolution-27-08"}
+{"id":"s27-t09","session_id":"s27","segment":"general","reference":"resolution-27-09","baseline_response":"escalate to agent","candidate_response":"resolution-27-09"}
+{"id":"s27-t10","session_id":"s27","segment":"general","reference":"resolution-27-10","baseline_response":"escalate to agent","candidate_response":"resolution-27-10"}
+{"id":"s27-t11","session_id":"s27","segment":"general","reference":"resolution-27-11","baseline_response":"resolution-27-11","candidate_response":"resolution-27-11"}
+{"id":"s28-t00","session_id":"s28","segment":"account_access","reference":"resolution-28-00","baseline_response":"resolution-28-00","candidate_response":"resolution-28-00"}
+{"id":"s28-t01","session_id":"s28","segment":"account_access","reference":"resolution-28-01","baseline_response":"resolution-28-01","candidate_response":"resolution-28-01"}
+{"id":"s28-t02","session_id":"s28","segment":"account_access","reference":"resolution-28-02","baseline_response":"resolution-28-02","candidate_response":"resolution-28-02"}
+{"id":"s28-t03","session_id":"s28","segment":"account_access","reference":"resolution-28-03","baseline_response":"resolution-28-03","candidate_response":"resolution-28-03"}
+{"id":"s28-t04","session_id":"s28","segment":"account_access","reference":"resolution-28-04","baseline_response":"resolution-28-04","candidate_response":"resolution-28-04"}
+{"id":"s28-t05","session_id":"s28","segment":"account_access","reference":"resolution-28-05","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s28-t06","session_id":"s28","segment":"account_access","reference":"resolution-28-06","baseline_response":"resolution-28-06","candidate_response":"resolution-28-06"}
+{"id":"s28-t07","session_id":"s28","segment":"account_access","reference":"resolution-28-07","baseline_response":"resolution-28-07","candidate_response":"resolution-28-07"}
+{"id":"s28-t08","session_id":"s28","segment":"account_access","reference":"resolution-28-08","baseline_response":"resolution-28-08","candidate_response":"resolution-28-08"}
+{"id":"s28-t09","session_id":"s28","segment":"account_access","reference":"resolution-28-09","baseline_response":"resolution-28-09","candidate_response":"resolution-28-09"}
+{"id":"s28-t10","session_id":"s28","segment":"account_access","reference":"resolution-28-10","baseline_response":"resolution-28-10","candidate_response":"resolution-28-10"}
+{"id":"s28-t11","session_id":"s28","segment":"account_access","reference":"resolution-28-11","baseline_response":"escalate to agent","candidate_response":"resolution-28-11"}
+{"id":"s29-t00","session_id":"s29","segment":"billing","reference":"resolution-29-00","baseline_response":"resolution-29-00","candidate_response":"resolution-29-00"}
+{"id":"s29-t01","session_id":"s29","segment":"billing","reference":"resolution-29-01","baseline_response":"escalate to agent","candidate_response":"resolution-29-01"}
+{"id":"s29-t02","session_id":"s29","segment":"billing","reference":"resolution-29-02","baseline_response":"resolution-29-02","candidate_response":"resolution-29-02"}
+{"id":"s29-t03","session_id":"s29","segment":"billing","reference":"resolution-29-03","baseline_response":"resolution-29-03","candidate_response":"resolution-29-03"}
+{"id":"s29-t04","session_id":"s29","segment":"billing","reference":"resolution-29-04","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s29-t05","session_id":"s29","segment":"billing","reference":"resolution-29-05","baseline_response":"resolution-29-05","candidate_response":"resolution-29-05"}
+{"id":"s29-t06","session_id":"s29","segment":"billing","reference":"resolution-29-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s29-t07","session_id":"s29","segment":"billing","reference":"resolution-29-07","baseline_response":"resolution-29-07","candidate_response":"resolution-29-07"}
+{"id":"s29-t08","session_id":"s29","segment":"billing","reference":"resolution-29-08","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s29-t09","session_id":"s29","segment":"billing","reference":"resolution-29-09","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s29-t10","session_id":"s29","segment":"billing","reference":"resolution-29-10","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s29-t11","session_id":"s29","segment":"billing","reference":"resolution-29-11","baseline_response":"resolution-29-11","candidate_response":"resolution-29-11"}
+{"id":"s30-t00","session_id":"s30","segment":"disputes","reference":"resolution-30-00","baseline_response":"escalate to agent","candidate_response":"resolution-30-00"}
+{"id":"s30-t01","session_id":"s30","segment":"disputes","reference":"resolution-30-01","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s30-t02","session_id":"s30","segment":"disputes","reference":"resolution-30-02","baseline_response":"resolution-30-02","candidate_response":"resolution-30-02"}
+{"id":"s30-t03","session_id":"s30","segment":"disputes","reference":"resolution-30-03","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s30-t04","session_id":"s30","segment":"disputes","reference":"resolution-30-04","baseline_response":"escalate to agent","candidate_response":"resolution-30-04"}
+{"id":"s30-t05","session_id":"s30","segment":"disputes","reference":"resolution-30-05","baseline_response":"resolution-30-05","candidate_response":"resolution-30-05"}
+{"id":"s30-t06","session_id":"s30","segment":"disputes","reference":"resolution-30-06","baseline_response":"resolution-30-06","candidate_response":"resolution-30-06"}
+{"id":"s30-t07","session_id":"s30","segment":"disputes","reference":"resolution-30-07","baseline_response":"resolution-30-07","candidate_response":"resolution-30-07"}
+{"id":"s30-t08","session_id":"s30","segment":"disputes","reference":"resolution-30-08","baseline_response":"escalate to agent","candidate_response":"resolution-30-08"}
+{"id":"s30-t09","session_id":"s30","segment":"disputes","reference":"resolution-30-09","baseline_response":"resolution-30-09","candidate_response":"resolution-30-09"}
+{"id":"s30-t10","session_id":"s30","segment":"disputes","reference":"resolution-30-10","baseline_response":"escalate to agent","candidate_response":"resolution-30-10"}
+{"id":"s30-t11","session_id":"s30","segment":"disputes","reference":"resolution-30-11","baseline_response":"resolution-30-11","candidate_response":"resolution-30-11"}
+{"id":"s31-t00","session_id":"s31","segment":"general","reference":"resolution-31-00","baseline_response":"resolution-31-00","candidate_response":"resolution-31-00"}
+{"id":"s31-t01","session_id":"s31","segment":"general","reference":"resolution-31-01","baseline_response":"resolution-31-01","candidate_response":"resolution-31-01"}
+{"id":"s31-t02","session_id":"s31","segment":"general","reference":"resolution-31-02","baseline_response":"resolution-31-02","candidate_response":"resolution-31-02"}
+{"id":"s31-t03","session_id":"s31","segment":"general","reference":"resolution-31-03","baseline_response":"resolution-31-03","candidate_response":"resolution-31-03"}
+{"id":"s31-t04","session_id":"s31","segment":"general","reference":"resolution-31-04","baseline_response":"resolution-31-04","candidate_response":"resolution-31-04"}
+{"id":"s31-t05","session_id":"s31","segment":"general","reference":"resolution-31-05","baseline_response":"resolution-31-05","candidate_response":"resolution-31-05"}
+{"id":"s31-t06","session_id":"s31","segment":"general","reference":"resolution-31-06","baseline_response":"resolution-31-06","candidate_response":"resolution-31-06"}
+{"id":"s31-t07","session_id":"s31","segment":"general","reference":"resolution-31-07","baseline_response":"resolution-31-07","candidate_response":"escalate to agent"}
+{"id":"s31-t08","session_id":"s31","segment":"general","reference":"resolution-31-08","baseline_response":"resolution-31-08","candidate_response":"resolution-31-08"}
+{"id":"s31-t09","session_id":"s31","segment":"general","reference":"resolution-31-09","baseline_response":"resolution-31-09","candidate_response":"escalate to agent"}
+{"id":"s31-t10","session_id":"s31","segment":"general","reference":"resolution-31-10","baseline_response":"resolution-31-10","candidate_response":"resolution-31-10"}
+{"id":"s31-t11","session_id":"s31","segment":"general","reference":"resolution-31-11","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s32-t00","session_id":"s32","segment":"account_access","reference":"resolution-32-00","baseline_response":"resolution-32-00","candidate_response":"resolution-32-00"}
+{"id":"s32-t01","session_id":"s32","segment":"account_access","reference":"resolution-32-01","baseline_response":"resolution-32-01","candidate_response":"resolution-32-01"}
+{"id":"s32-t02","session_id":"s32","segment":"account_access","reference":"resolution-32-02","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s32-t03","session_id":"s32","segment":"account_access","reference":"resolution-32-03","baseline_response":"resolution-32-03","candidate_response":"resolution-32-03"}
+{"id":"s32-t04","session_id":"s32","segment":"account_access","reference":"resolution-32-04","baseline_response":"resolution-32-04","candidate_response":"resolution-32-04"}
+{"id":"s32-t05","session_id":"s32","segment":"account_access","reference":"resolution-32-05","baseline_response":"resolution-32-05","candidate_response":"resolution-32-05"}
+{"id":"s32-t06","session_id":"s32","segment":"account_access","reference":"resolution-32-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s32-t07","session_id":"s32","segment":"account_access","reference":"resolution-32-07","baseline_response":"resolution-32-07","candidate_response":"escalate to agent"}
+{"id":"s32-t08","session_id":"s32","segment":"account_access","reference":"resolution-32-08","baseline_response":"resolution-32-08","candidate_response":"resolution-32-08"}
+{"id":"s32-t09","session_id":"s32","segment":"account_access","reference":"resolution-32-09","baseline_response":"escalate to agent","candidate_response":"resolution-32-09"}
+{"id":"s32-t10","session_id":"s32","segment":"account_access","reference":"resolution-32-10","baseline_response":"resolution-32-10","candidate_response":"resolution-32-10"}
+{"id":"s32-t11","session_id":"s32","segment":"account_access","reference":"resolution-32-11","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s33-t00","session_id":"s33","segment":"billing","reference":"resolution-33-00","baseline_response":"resolution-33-00","candidate_response":"resolution-33-00"}
+{"id":"s33-t01","session_id":"s33","segment":"billing","reference":"resolution-33-01","baseline_response":"resolution-33-01","candidate_response":"escalate to agent"}
+{"id":"s33-t02","session_id":"s33","segment":"billing","reference":"resolution-33-02","baseline_response":"resolution-33-02","candidate_response":"resolution-33-02"}
+{"id":"s33-t03","session_id":"s33","segment":"billing","reference":"resolution-33-03","baseline_response":"resolution-33-03","candidate_response":"resolution-33-03"}
+{"id":"s33-t04","session_id":"s33","segment":"billing","reference":"resolution-33-04","baseline_response":"resolution-33-04","candidate_response":"resolution-33-04"}
+{"id":"s33-t05","session_id":"s33","segment":"billing","reference":"resolution-33-05","baseline_response":"resolution-33-05","candidate_response":"resolution-33-05"}
+{"id":"s33-t06","session_id":"s33","segment":"billing","reference":"resolution-33-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s33-t07","session_id":"s33","segment":"billing","reference":"resolution-33-07","baseline_response":"resolution-33-07","candidate_response":"resolution-33-07"}
+{"id":"s33-t08","session_id":"s33","segment":"billing","reference":"resolution-33-08","baseline_response":"resolution-33-08","candidate_response":"resolution-33-08"}
+{"id":"s33-t09","session_id":"s33","segment":"billing","reference":"resolution-33-09","baseline_response":"resolution-33-09","candidate_response":"resolution-33-09"}
+{"id":"s33-t10","session_id":"s33","segment":"billing","reference":"resolution-33-10","baseline_response":"resolution-33-10","candidate_response":"resolution-33-10"}
+{"id":"s33-t11","session_id":"s33","segment":"billing","reference":"resolution-33-11","baseline_response":"resolution-33-11","candidate_response":"resolution-33-11"}
+{"id":"s34-t00","session_id":"s34","segment":"disputes","reference":"resolution-34-00","baseline_response":"resolution-34-00","candidate_response":"resolution-34-00"}
+{"id":"s34-t01","session_id":"s34","segment":"disputes","reference":"resolution-34-01","baseline_response":"resolution-34-01","candidate_response":"resolution-34-01"}
+{"id":"s34-t02","session_id":"s34","segment":"disputes","reference":"resolution-34-02","baseline_response":"resolution-34-02","candidate_response":"resolution-34-02"}
+{"id":"s34-t03","session_id":"s34","segment":"disputes","reference":"resolution-34-03","baseline_response":"resolution-34-03","candidate_response":"resolution-34-03"}
+{"id":"s34-t04","session_id":"s34","segment":"disputes","reference":"resolution-34-04","baseline_response":"resolution-34-04","candidate_response":"resolution-34-04"}
+{"id":"s34-t05","session_id":"s34","segment":"disputes","reference":"resolution-34-05","baseline_response":"resolution-34-05","candidate_response":"resolution-34-05"}
+{"id":"s34-t06","session_id":"s34","segment":"disputes","reference":"resolution-34-06","baseline_response":"resolution-34-06","candidate_response":"resolution-34-06"}
+{"id":"s34-t07","session_id":"s34","segment":"disputes","reference":"resolution-34-07","baseline_response":"resolution-34-07","candidate_response":"resolution-34-07"}
+{"id":"s34-t08","session_id":"s34","segment":"disputes","reference":"resolution-34-08","baseline_response":"resolution-34-08","candidate_response":"resolution-34-08"}
+{"id":"s34-t09","session_id":"s34","segment":"disputes","reference":"resolution-34-09","baseline_response":"resolution-34-09","candidate_response":"resolution-34-09"}
+{"id":"s34-t10","session_id":"s34","segment":"disputes","reference":"resolution-34-10","baseline_response":"resolution-34-10","candidate_response":"resolution-34-10"}
+{"id":"s34-t11","session_id":"s34","segment":"disputes","reference":"resolution-34-11","baseline_response":"resolution-34-11","candidate_response":"resolution-34-11"}
+{"id":"s35-t00","session_id":"s35","segment":"general","reference":"resolution-35-00","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s35-t01","session_id":"s35","segment":"general","reference":"resolution-35-01","baseline_response":"resolution-35-01","candidate_response":"resolution-35-01"}
+{"id":"s35-t02","session_id":"s35","segment":"general","reference":"resolution-35-02","baseline_response":"resolution-35-02","candidate_response":"resolution-35-02"}
+{"id":"s35-t03","session_id":"s35","segment":"general","reference":"resolution-35-03","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s35-t04","session_id":"s35","segment":"general","reference":"resolution-35-04","baseline_response":"escalate to agent","candidate_response":"resolution-35-04"}
+{"id":"s35-t05","session_id":"s35","segment":"general","reference":"resolution-35-05","baseline_response":"resolution-35-05","candidate_response":"resolution-35-05"}
+{"id":"s35-t06","session_id":"s35","segment":"general","reference":"resolution-35-06","baseline_response":"resolution-35-06","candidate_response":"resolution-35-06"}
+{"id":"s35-t07","session_id":"s35","segment":"general","reference":"resolution-35-07","baseline_response":"resolution-35-07","candidate_response":"resolution-35-07"}
+{"id":"s35-t08","session_id":"s35","segment":"general","reference":"resolution-35-08","baseline_response":"resolution-35-08","candidate_response":"resolution-35-08"}
+{"id":"s35-t09","session_id":"s35","segment":"general","reference":"resolution-35-09","baseline_response":"resolution-35-09","candidate_response":"resolution-35-09"}
+{"id":"s35-t10","session_id":"s35","segment":"general","reference":"resolution-35-10","baseline_response":"resolution-35-10","candidate_response":"resolution-35-10"}
+{"id":"s35-t11","session_id":"s35","segment":"general","reference":"resolution-35-11","baseline_response":"resolution-35-11","candidate_response":"resolution-35-11"}
+{"id":"s36-t00","session_id":"s36","segment":"account_access","reference":"resolution-36-00","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s36-t01","session_id":"s36","segment":"account_access","reference":"resolution-36-01","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s36-t02","session_id":"s36","segment":"account_access","reference":"resolution-36-02","baseline_response":"escalate to agent","candidate_response":"resolution-36-02"}
+{"id":"s36-t03","session_id":"s36","segment":"account_access","reference":"resolution-36-03","baseline_response":"resolution-36-03","candidate_response":"resolution-36-03"}
+{"id":"s36-t04","session_id":"s36","segment":"account_access","reference":"resolution-36-04","baseline_response":"resolution-36-04","candidate_response":"resolution-36-04"}
+{"id":"s36-t05","session_id":"s36","segment":"account_access","reference":"resolution-36-05","baseline_response":"resolution-36-05","candidate_response":"resolution-36-05"}
+{"id":"s36-t06","session_id":"s36","segment":"account_access","reference":"resolution-36-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s36-t07","session_id":"s36","segment":"account_access","reference":"resolution-36-07","baseline_response":"resolution-36-07","candidate_response":"resolution-36-07"}
+{"id":"s36-t08","session_id":"s36","segment":"account_access","reference":"resolution-36-08","baseline_response":"resolution-36-08","candidate_response":"resolution-36-08"}
+{"id":"s36-t09","session_id":"s36","segment":"account_access","reference":"resolution-36-09","baseline_response":"resolution-36-09","candidate_response":"resolution-36-09"}
+{"id":"s36-t10","session_id":"s36","segment":"account_access","reference":"resolution-36-10","baseline_response":"resolution-36-10","candidate_response":"resolution-36-10"}
+{"id":"s36-t11","session_id":"s36","segment":"account_access","reference":"resolution-36-11","baseline_response":"escalate to agent","candidate_response":"resolution-36-11"}
+{"id":"s37-t00","session_id":"s37","segment":"billing","reference":"resolution-37-00","baseline_response":"resolution-37-00","candidate_response":"resolution-37-00"}
+{"id":"s37-t01","session_id":"s37","segment":"billing","reference":"resolution-37-01","baseline_response":"resolution-37-01","candidate_response":"resolution-37-01"}
+{"id":"s37-t02","session_id":"s37","segment":"billing","reference":"resolution-37-02","baseline_response":"resolution-37-02","candidate_response":"resolution-37-02"}
+{"id":"s37-t03","session_id":"s37","segment":"billing","reference":"resolution-37-03","baseline_response":"resolution-37-03","candidate_response":"resolution-37-03"}
+{"id":"s37-t04","session_id":"s37","segment":"billing","reference":"resolution-37-04","baseline_response":"resolution-37-04","candidate_response":"resolution-37-04"}
+{"id":"s37-t05","session_id":"s37","segment":"billing","reference":"resolution-37-05","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s37-t06","session_id":"s37","segment":"billing","reference":"resolution-37-06","baseline_response":"resolution-37-06","candidate_response":"resolution-37-06"}
+{"id":"s37-t07","session_id":"s37","segment":"billing","reference":"resolution-37-07","baseline_response":"resolution-37-07","candidate_response":"resolution-37-07"}
+{"id":"s37-t08","session_id":"s37","segment":"billing","reference":"resolution-37-08","baseline_response":"resolution-37-08","candidate_response":"resolution-37-08"}
+{"id":"s37-t09","session_id":"s37","segment":"billing","reference":"resolution-37-09","baseline_response":"resolution-37-09","candidate_response":"resolution-37-09"}
+{"id":"s37-t10","session_id":"s37","segment":"billing","reference":"resolution-37-10","baseline_response":"resolution-37-10","candidate_response":"resolution-37-10"}
+{"id":"s37-t11","session_id":"s37","segment":"billing","reference":"resolution-37-11","baseline_response":"resolution-37-11","candidate_response":"resolution-37-11"}
+{"id":"s38-t00","session_id":"s38","segment":"disputes","reference":"resolution-38-00","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s38-t01","session_id":"s38","segment":"disputes","reference":"resolution-38-01","baseline_response":"resolution-38-01","candidate_response":"resolution-38-01"}
+{"id":"s38-t02","session_id":"s38","segment":"disputes","reference":"resolution-38-02","baseline_response":"resolution-38-02","candidate_response":"resolution-38-02"}
+{"id":"s38-t03","session_id":"s38","segment":"disputes","reference":"resolution-38-03","baseline_response":"resolution-38-03","candidate_response":"resolution-38-03"}
+{"id":"s38-t04","session_id":"s38","segment":"disputes","reference":"resolution-38-04","baseline_response":"resolution-38-04","candidate_response":"resolution-38-04"}
+{"id":"s38-t05","session_id":"s38","segment":"disputes","reference":"resolution-38-05","baseline_response":"resolution-38-05","candidate_response":"resolution-38-05"}
+{"id":"s38-t06","session_id":"s38","segment":"disputes","reference":"resolution-38-06","baseline_response":"resolution-38-06","candidate_response":"resolution-38-06"}
+{"id":"s38-t07","session_id":"s38","segment":"disputes","reference":"resolution-38-07","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s38-t08","session_id":"s38","segment":"disputes","reference":"resolution-38-08","baseline_response":"resolution-38-08","candidate_response":"resolution-38-08"}
+{"id":"s38-t09","session_id":"s38","segment":"disputes","reference":"resolution-38-09","baseline_response":"resolution-38-09","candidate_response":"resolution-38-09"}
+{"id":"s38-t10","session_id":"s38","segment":"disputes","reference":"resolution-38-10","baseline_response":"resolution-38-10","candidate_response":"resolution-38-10"}
+{"id":"s38-t11","session_id":"s38","segment":"disputes","reference":"resolution-38-11","baseline_response":"resolution-38-11","candidate_response":"resolution-38-11"}
+{"id":"s39-t00","session_id":"s39","segment":"general","reference":"resolution-39-00","baseline_response":"resolution-39-00","candidate_response":"resolution-39-00"}
+{"id":"s39-t01","session_id":"s39","segment":"general","reference":"resolution-39-01","baseline_response":"resolution-39-01","candidate_response":"resolution-39-01"}
+{"id":"s39-t02","session_id":"s39","segment":"general","reference":"resolution-39-02","baseline_response":"resolution-39-02","candidate_response":"resolution-39-02"}
+{"id":"s39-t03","session_id":"s39","segment":"general","reference":"resolution-39-03","baseline_response":"resolution-39-03","candidate_response":"resolution-39-03"}
+{"id":"s39-t04","session_id":"s39","segment":"general","reference":"resolution-39-04","baseline_response":"resolution-39-04","candidate_response":"resolution-39-04"}
+{"id":"s39-t05","session_id":"s39","segment":"general","reference":"resolution-39-05","baseline_response":"resolution-39-05","candidate_response":"resolution-39-05"}
+{"id":"s39-t06","session_id":"s39","segment":"general","reference":"resolution-39-06","baseline_response":"resolution-39-06","candidate_response":"resolution-39-06"}
+{"id":"s39-t07","session_id":"s39","segment":"general","reference":"resolution-39-07","baseline_response":"resolution-39-07","candidate_response":"resolution-39-07"}
+{"id":"s39-t08","session_id":"s39","segment":"general","reference":"resolution-39-08","baseline_response":"resolution-39-08","candidate_response":"resolution-39-08"}
+{"id":"s39-t09","session_id":"s39","segment":"general","reference":"resolution-39-09","baseline_response":"resolution-39-09","candidate_response":"resolution-39-09"}
+{"id":"s39-t10","session_id":"s39","segment":"general","reference":"resolution-39-10","baseline_response":"resolution-39-10","candidate_response":"resolution-39-10"}
+{"id":"s39-t11","session_id":"s39","segment":"general","reference":"resolution-39-11","baseline_response":"resolution-39-11","candidate_response":"resolution-39-11"}
+{"id":"s40-t00","session_id":"s40","segment":"account_access","reference":"resolution-40-00","baseline_response":"resolution-40-00","candidate_response":"resolution-40-00"}
+{"id":"s40-t01","session_id":"s40","segment":"account_access","reference":"resolution-40-01","baseline_response":"resolution-40-01","candidate_response":"resolution-40-01"}
+{"id":"s40-t02","session_id":"s40","segment":"account_access","reference":"resolution-40-02","baseline_response":"resolution-40-02","candidate_response":"resolution-40-02"}
+{"id":"s40-t03","session_id":"s40","segment":"account_access","reference":"resolution-40-03","baseline_response":"resolution-40-03","candidate_response":"resolution-40-03"}
+{"id":"s40-t04","session_id":"s40","segment":"account_access","reference":"resolution-40-04","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s40-t05","session_id":"s40","segment":"account_access","reference":"resolution-40-05","baseline_response":"resolution-40-05","candidate_response":"resolution-40-05"}
+{"id":"s40-t06","session_id":"s40","segment":"account_access","reference":"resolution-40-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s40-t07","session_id":"s40","segment":"account_access","reference":"resolution-40-07","baseline_response":"resolution-40-07","candidate_response":"resolution-40-07"}
+{"id":"s40-t08","session_id":"s40","segment":"account_access","reference":"resolution-40-08","baseline_response":"resolution-40-08","candidate_response":"escalate to agent"}
+{"id":"s40-t09","session_id":"s40","segment":"account_access","reference":"resolution-40-09","baseline_response":"resolution-40-09","candidate_response":"escalate to agent"}
+{"id":"s40-t10","session_id":"s40","segment":"account_access","reference":"resolution-40-10","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s40-t11","session_id":"s40","segment":"account_access","reference":"resolution-40-11","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s41-t00","session_id":"s41","segment":"billing","reference":"resolution-41-00","baseline_response":"resolution-41-00","candidate_response":"escalate to agent"}
+{"id":"s41-t01","session_id":"s41","segment":"billing","reference":"resolution-41-01","baseline_response":"resolution-41-01","candidate_response":"resolution-41-01"}
+{"id":"s41-t02","session_id":"s41","segment":"billing","reference":"resolution-41-02","baseline_response":"resolution-41-02","candidate_response":"resolution-41-02"}
+{"id":"s41-t03","session_id":"s41","segment":"billing","reference":"resolution-41-03","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s41-t04","session_id":"s41","segment":"billing","reference":"resolution-41-04","baseline_response":"resolution-41-04","candidate_response":"resolution-41-04"}
+{"id":"s41-t05","session_id":"s41","segment":"billing","reference":"resolution-41-05","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s41-t06","session_id":"s41","segment":"billing","reference":"resolution-41-06","baseline_response":"resolution-41-06","candidate_response":"resolution-41-06"}
+{"id":"s41-t07","session_id":"s41","segment":"billing","reference":"resolution-41-07","baseline_response":"resolution-41-07","candidate_response":"resolution-41-07"}
+{"id":"s41-t08","session_id":"s41","segment":"billing","reference":"resolution-41-08","baseline_response":"resolution-41-08","candidate_response":"resolution-41-08"}
+{"id":"s41-t09","session_id":"s41","segment":"billing","reference":"resolution-41-09","baseline_response":"resolution-41-09","candidate_response":"escalate to agent"}
+{"id":"s41-t10","session_id":"s41","segment":"billing","reference":"resolution-41-10","baseline_response":"resolution-41-10","candidate_response":"resolution-41-10"}
+{"id":"s41-t11","session_id":"s41","segment":"billing","reference":"resolution-41-11","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s42-t00","session_id":"s42","segment":"disputes","reference":"resolution-42-00","baseline_response":"escalate to agent","candidate_response":"resolution-42-00"}
+{"id":"s42-t01","session_id":"s42","segment":"disputes","reference":"resolution-42-01","baseline_response":"resolution-42-01","candidate_response":"resolution-42-01"}
+{"id":"s42-t02","session_id":"s42","segment":"disputes","reference":"resolution-42-02","baseline_response":"resolution-42-02","candidate_response":"escalate to agent"}
+{"id":"s42-t03","session_id":"s42","segment":"disputes","reference":"resolution-42-03","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s42-t04","session_id":"s42","segment":"disputes","reference":"resolution-42-04","baseline_response":"resolution-42-04","candidate_response":"resolution-42-04"}
+{"id":"s42-t05","session_id":"s42","segment":"disputes","reference":"resolution-42-05","baseline_response":"resolution-42-05","candidate_response":"resolution-42-05"}
+{"id":"s42-t06","session_id":"s42","segment":"disputes","reference":"resolution-42-06","baseline_response":"resolution-42-06","candidate_response":"resolution-42-06"}
+{"id":"s42-t07","session_id":"s42","segment":"disputes","reference":"resolution-42-07","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s42-t08","session_id":"s42","segment":"disputes","reference":"resolution-42-08","baseline_response":"resolution-42-08","candidate_response":"resolution-42-08"}
+{"id":"s42-t09","session_id":"s42","segment":"disputes","reference":"resolution-42-09","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s42-t10","session_id":"s42","segment":"disputes","reference":"resolution-42-10","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s42-t11","session_id":"s42","segment":"disputes","reference":"resolution-42-11","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s43-t00","session_id":"s43","segment":"general","reference":"resolution-43-00","baseline_response":"resolution-43-00","candidate_response":"resolution-43-00"}
+{"id":"s43-t01","session_id":"s43","segment":"general","reference":"resolution-43-01","baseline_response":"resolution-43-01","candidate_response":"resolution-43-01"}
+{"id":"s43-t02","session_id":"s43","segment":"general","reference":"resolution-43-02","baseline_response":"resolution-43-02","candidate_response":"resolution-43-02"}
+{"id":"s43-t03","session_id":"s43","segment":"general","reference":"resolution-43-03","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s43-t04","session_id":"s43","segment":"general","reference":"resolution-43-04","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s43-t05","session_id":"s43","segment":"general","reference":"resolution-43-05","baseline_response":"resolution-43-05","candidate_response":"resolution-43-05"}
+{"id":"s43-t06","session_id":"s43","segment":"general","reference":"resolution-43-06","baseline_response":"escalate to agent","candidate_response":"resolution-43-06"}
+{"id":"s43-t07","session_id":"s43","segment":"general","reference":"resolution-43-07","baseline_response":"resolution-43-07","candidate_response":"resolution-43-07"}
+{"id":"s43-t08","session_id":"s43","segment":"general","reference":"resolution-43-08","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s43-t09","session_id":"s43","segment":"general","reference":"resolution-43-09","baseline_response":"resolution-43-09","candidate_response":"resolution-43-09"}
+{"id":"s43-t10","session_id":"s43","segment":"general","reference":"resolution-43-10","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s43-t11","session_id":"s43","segment":"general","reference":"resolution-43-11","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s44-t00","session_id":"s44","segment":"account_access","reference":"resolution-44-00","baseline_response":"resolution-44-00","candidate_response":"resolution-44-00"}
+{"id":"s44-t01","session_id":"s44","segment":"account_access","reference":"resolution-44-01","baseline_response":"escalate to agent","candidate_response":"resolution-44-01"}
+{"id":"s44-t02","session_id":"s44","segment":"account_access","reference":"resolution-44-02","baseline_response":"escalate to agent","candidate_response":"resolution-44-02"}
+{"id":"s44-t03","session_id":"s44","segment":"account_access","reference":"resolution-44-03","baseline_response":"escalate to agent","candidate_response":"resolution-44-03"}
+{"id":"s44-t04","session_id":"s44","segment":"account_access","reference":"resolution-44-04","baseline_response":"resolution-44-04","candidate_response":"resolution-44-04"}
+{"id":"s44-t05","session_id":"s44","segment":"account_access","reference":"resolution-44-05","baseline_response":"resolution-44-05","candidate_response":"resolution-44-05"}
+{"id":"s44-t06","session_id":"s44","segment":"account_access","reference":"resolution-44-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s44-t07","session_id":"s44","segment":"account_access","reference":"resolution-44-07","baseline_response":"resolution-44-07","candidate_response":"resolution-44-07"}
+{"id":"s44-t08","session_id":"s44","segment":"account_access","reference":"resolution-44-08","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s44-t09","session_id":"s44","segment":"account_access","reference":"resolution-44-09","baseline_response":"resolution-44-09","candidate_response":"resolution-44-09"}
+{"id":"s44-t10","session_id":"s44","segment":"account_access","reference":"resolution-44-10","baseline_response":"resolution-44-10","candidate_response":"resolution-44-10"}
+{"id":"s44-t11","session_id":"s44","segment":"account_access","reference":"resolution-44-11","baseline_response":"escalate to agent","candidate_response":"resolution-44-11"}
+{"id":"s45-t00","session_id":"s45","segment":"billing","reference":"resolution-45-00","baseline_response":"resolution-45-00","candidate_response":"resolution-45-00"}
+{"id":"s45-t01","session_id":"s45","segment":"billing","reference":"resolution-45-01","baseline_response":"resolution-45-01","candidate_response":"resolution-45-01"}
+{"id":"s45-t02","session_id":"s45","segment":"billing","reference":"resolution-45-02","baseline_response":"resolution-45-02","candidate_response":"resolution-45-02"}
+{"id":"s45-t03","session_id":"s45","segment":"billing","reference":"resolution-45-03","baseline_response":"resolution-45-03","candidate_response":"resolution-45-03"}
+{"id":"s45-t04","session_id":"s45","segment":"billing","reference":"resolution-45-04","baseline_response":"resolution-45-04","candidate_response":"resolution-45-04"}
+{"id":"s45-t05","session_id":"s45","segment":"billing","reference":"resolution-45-05","baseline_response":"resolution-45-05","candidate_response":"resolution-45-05"}
+{"id":"s45-t06","session_id":"s45","segment":"billing","reference":"resolution-45-06","baseline_response":"resolution-45-06","candidate_response":"resolution-45-06"}
+{"id":"s45-t07","session_id":"s45","segment":"billing","reference":"resolution-45-07","baseline_response":"resolution-45-07","candidate_response":"resolution-45-07"}
+{"id":"s45-t08","session_id":"s45","segment":"billing","reference":"resolution-45-08","baseline_response":"resolution-45-08","candidate_response":"resolution-45-08"}
+{"id":"s45-t09","session_id":"s45","segment":"billing","reference":"resolution-45-09","baseline_response":"resolution-45-09","candidate_response":"resolution-45-09"}
+{"id":"s45-t10","session_id":"s45","segment":"billing","reference":"resolution-45-10","baseline_response":"resolution-45-10","candidate_response":"resolution-45-10"}
+{"id":"s45-t11","session_id":"s45","segment":"billing","reference":"resolution-45-11","baseline_response":"resolution-45-11","candidate_response":"resolution-45-11"}
+{"id":"s46-t00","session_id":"s46","segment":"disputes","reference":"resolution-46-00","baseline_response":"resolution-46-00","candidate_response":"resolution-46-00"}
+{"id":"s46-t01","session_id":"s46","segment":"disputes","reference":"resolution-46-01","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s46-t02","session_id":"s46","segment":"disputes","reference":"resolution-46-02","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s46-t03","session_id":"s46","segment":"disputes","reference":"resolution-46-03","baseline_response":"resolution-46-03","candidate_response":"resolution-46-03"}
+{"id":"s46-t04","session_id":"s46","segment":"disputes","reference":"resolution-46-04","baseline_response":"resolution-46-04","candidate_response":"resolution-46-04"}
+{"id":"s46-t05","session_id":"s46","segment":"disputes","reference":"resolution-46-05","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s46-t06","session_id":"s46","segment":"disputes","reference":"resolution-46-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s46-t07","session_id":"s46","segment":"disputes","reference":"resolution-46-07","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s46-t08","session_id":"s46","segment":"disputes","reference":"resolution-46-08","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s46-t09","session_id":"s46","segment":"disputes","reference":"resolution-46-09","baseline_response":"resolution-46-09","candidate_response":"resolution-46-09"}
+{"id":"s46-t10","session_id":"s46","segment":"disputes","reference":"resolution-46-10","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s46-t11","session_id":"s46","segment":"disputes","reference":"resolution-46-11","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s47-t00","session_id":"s47","segment":"general","reference":"resolution-47-00","baseline_response":"resolution-47-00","candidate_response":"resolution-47-00"}
+{"id":"s47-t01","session_id":"s47","segment":"general","reference":"resolution-47-01","baseline_response":"resolution-47-01","candidate_response":"resolution-47-01"}
+{"id":"s47-t02","session_id":"s47","segment":"general","reference":"resolution-47-02","baseline_response":"resolution-47-02","candidate_response":"resolution-47-02"}
+{"id":"s47-t03","session_id":"s47","segment":"general","reference":"resolution-47-03","baseline_response":"resolution-47-03","candidate_response":"resolution-47-03"}
+{"id":"s47-t04","session_id":"s47","segment":"general","reference":"resolution-47-04","baseline_response":"resolution-47-04","candidate_response":"resolution-47-04"}
+{"id":"s47-t05","session_id":"s47","segment":"general","reference":"resolution-47-05","baseline_response":"resolution-47-05","candidate_response":"resolution-47-05"}
+{"id":"s47-t06","session_id":"s47","segment":"general","reference":"resolution-47-06","baseline_response":"resolution-47-06","candidate_response":"resolution-47-06"}
+{"id":"s47-t07","session_id":"s47","segment":"general","reference":"resolution-47-07","baseline_response":"resolution-47-07","candidate_response":"resolution-47-07"}
+{"id":"s47-t08","session_id":"s47","segment":"general","reference":"resolution-47-08","baseline_response":"resolution-47-08","candidate_response":"resolution-47-08"}
+{"id":"s47-t09","session_id":"s47","segment":"general","reference":"resolution-47-09","baseline_response":"resolution-47-09","candidate_response":"resolution-47-09"}
+{"id":"s47-t10","session_id":"s47","segment":"general","reference":"resolution-47-10","baseline_response":"resolution-47-10","candidate_response":"resolution-47-10"}
+{"id":"s47-t11","session_id":"s47","segment":"general","reference":"resolution-47-11","baseline_response":"resolution-47-11","candidate_response":"resolution-47-11"}
+{"id":"s48-t00","session_id":"s48","segment":"account_access","reference":"resolution-48-00","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s48-t01","session_id":"s48","segment":"account_access","reference":"resolution-48-01","baseline_response":"resolution-48-01","candidate_response":"resolution-48-01"}
+{"id":"s48-t02","session_id":"s48","segment":"account_access","reference":"resolution-48-02","baseline_response":"resolution-48-02","candidate_response":"resolution-48-02"}
+{"id":"s48-t03","session_id":"s48","segment":"account_access","reference":"resolution-48-03","baseline_response":"resolution-48-03","candidate_response":"resolution-48-03"}
+{"id":"s48-t04","session_id":"s48","segment":"account_access","reference":"resolution-48-04","baseline_response":"resolution-48-04","candidate_response":"resolution-48-04"}
+{"id":"s48-t05","session_id":"s48","segment":"account_access","reference":"resolution-48-05","baseline_response":"resolution-48-05","candidate_response":"resolution-48-05"}
+{"id":"s48-t06","session_id":"s48","segment":"account_access","reference":"resolution-48-06","baseline_response":"resolution-48-06","candidate_response":"resolution-48-06"}
+{"id":"s48-t07","session_id":"s48","segment":"account_access","reference":"resolution-48-07","baseline_response":"resolution-48-07","candidate_response":"resolution-48-07"}
+{"id":"s48-t08","session_id":"s48","segment":"account_access","reference":"resolution-48-08","baseline_response":"resolution-48-08","candidate_response":"resolution-48-08"}
+{"id":"s48-t09","session_id":"s48","segment":"account_access","reference":"resolution-48-09","baseline_response":"resolution-48-09","candidate_response":"resolution-48-09"}
+{"id":"s48-t10","session_id":"s48","segment":"account_access","reference":"resolution-48-10","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s48-t11","session_id":"s48","segment":"account_access","reference":"resolution-48-11","baseline_response":"resolution-48-11","candidate_response":"resolution-48-11"}
+{"id":"s49-t00","session_id":"s49","segment":"billing","reference":"resolution-49-00","baseline_response":"resolution-49-00","candidate_response":"resolution-49-00"}
+{"id":"s49-t01","session_id":"s49","segment":"billing","reference":"resolution-49-01","baseline_response":"resolution-49-01","candidate_response":"resolution-49-01"}
+{"id":"s49-t02","session_id":"s49","segment":"billing","reference":"resolution-49-02","baseline_response":"resolution-49-02","candidate_response":"resolution-49-02"}
+{"id":"s49-t03","session_id":"s49","segment":"billing","reference":"resolution-49-03","baseline_response":"resolution-49-03","candidate_response":"resolution-49-03"}
+{"id":"s49-t04","session_id":"s49","segment":"billing","reference":"resolution-49-04","baseline_response":"resolution-49-04","candidate_response":"resolution-49-04"}
+{"id":"s49-t05","session_id":"s49","segment":"billing","reference":"resolution-49-05","baseline_response":"resolution-49-05","candidate_response":"resolution-49-05"}
+{"id":"s49-t06","session_id":"s49","segment":"billing","reference":"resolution-49-06","baseline_response":"resolution-49-06","candidate_response":"resolution-49-06"}
+{"id":"s49-t07","session_id":"s49","segment":"billing","reference":"resolution-49-07","baseline_response":"resolution-49-07","candidate_response":"resolution-49-07"}
+{"id":"s49-t08","session_id":"s49","segment":"billing","reference":"resolution-49-08","baseline_response":"resolution-49-08","candidate_response":"resolution-49-08"}
+{"id":"s49-t09","session_id":"s49","segment":"billing","reference":"resolution-49-09","baseline_response":"resolution-49-09","candidate_response":"resolution-49-09"}
+{"id":"s49-t10","session_id":"s49","segment":"billing","reference":"resolution-49-10","baseline_response":"resolution-49-10","candidate_response":"resolution-49-10"}
+{"id":"s49-t11","session_id":"s49","segment":"billing","reference":"resolution-49-11","baseline_response":"resolution-49-11","candidate_response":"resolution-49-11"}
+{"id":"s50-t00","session_id":"s50","segment":"disputes","reference":"resolution-50-00","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s50-t01","session_id":"s50","segment":"disputes","reference":"resolution-50-01","baseline_response":"resolution-50-01","candidate_response":"resolution-50-01"}
+{"id":"s50-t02","session_id":"s50","segment":"disputes","reference":"resolution-50-02","baseline_response":"resolution-50-02","candidate_response":"resolution-50-02"}
+{"id":"s50-t03","session_id":"s50","segment":"disputes","reference":"resolution-50-03","baseline_response":"resolution-50-03","candidate_response":"resolution-50-03"}
+{"id":"s50-t04","session_id":"s50","segment":"disputes","reference":"resolution-50-04","baseline_response":"resolution-50-04","candidate_response":"resolution-50-04"}
+{"id":"s50-t05","session_id":"s50","segment":"disputes","reference":"resolution-50-05","baseline_response":"resolution-50-05","candidate_response":"resolution-50-05"}
+{"id":"s50-t06","session_id":"s50","segment":"disputes","reference":"resolution-50-06","baseline_response":"resolution-50-06","candidate_response":"resolution-50-06"}
+{"id":"s50-t07","session_id":"s50","segment":"disputes","reference":"resolution-50-07","baseline_response":"resolution-50-07","candidate_response":"escalate to agent"}
+{"id":"s50-t08","session_id":"s50","segment":"disputes","reference":"resolution-50-08","baseline_response":"escalate to agent","candidate_response":"resolution-50-08"}
+{"id":"s50-t09","session_id":"s50","segment":"disputes","reference":"resolution-50-09","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s50-t10","session_id":"s50","segment":"disputes","reference":"resolution-50-10","baseline_response":"resolution-50-10","candidate_response":"escalate to agent"}
+{"id":"s50-t11","session_id":"s50","segment":"disputes","reference":"resolution-50-11","baseline_response":"resolution-50-11","candidate_response":"resolution-50-11"}
+{"id":"s51-t00","session_id":"s51","segment":"general","reference":"resolution-51-00","baseline_response":"resolution-51-00","candidate_response":"resolution-51-00"}
+{"id":"s51-t01","session_id":"s51","segment":"general","reference":"resolution-51-01","baseline_response":"resolution-51-01","candidate_response":"resolution-51-01"}
+{"id":"s51-t02","session_id":"s51","segment":"general","reference":"resolution-51-02","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s51-t03","session_id":"s51","segment":"general","reference":"resolution-51-03","baseline_response":"resolution-51-03","candidate_response":"escalate to agent"}
+{"id":"s51-t04","session_id":"s51","segment":"general","reference":"resolution-51-04","baseline_response":"resolution-51-04","candidate_response":"escalate to agent"}
+{"id":"s51-t05","session_id":"s51","segment":"general","reference":"resolution-51-05","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s51-t06","session_id":"s51","segment":"general","reference":"resolution-51-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s51-t07","session_id":"s51","segment":"general","reference":"resolution-51-07","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s51-t08","session_id":"s51","segment":"general","reference":"resolution-51-08","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s51-t09","session_id":"s51","segment":"general","reference":"resolution-51-09","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s51-t10","session_id":"s51","segment":"general","reference":"resolution-51-10","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s51-t11","session_id":"s51","segment":"general","reference":"resolution-51-11","baseline_response":"resolution-51-11","candidate_response":"resolution-51-11"}
+{"id":"s52-t00","session_id":"s52","segment":"account_access","reference":"resolution-52-00","baseline_response":"resolution-52-00","candidate_response":"resolution-52-00"}
+{"id":"s52-t01","session_id":"s52","segment":"account_access","reference":"resolution-52-01","baseline_response":"resolution-52-01","candidate_response":"resolution-52-01"}
+{"id":"s52-t02","session_id":"s52","segment":"account_access","reference":"resolution-52-02","baseline_response":"resolution-52-02","candidate_response":"resolution-52-02"}
+{"id":"s52-t03","session_id":"s52","segment":"account_access","reference":"resolution-52-03","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s52-t04","session_id":"s52","segment":"account_access","reference":"resolution-52-04","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s52-t05","session_id":"s52","segment":"account_access","reference":"resolution-52-05","baseline_response":"resolution-52-05","candidate_response":"resolution-52-05"}
+{"id":"s52-t06","session_id":"s52","segment":"account_access","reference":"resolution-52-06","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s52-t07","session_id":"s52","segment":"account_access","reference":"resolution-52-07","baseline_response":"resolution-52-07","candidate_response":"resolution-52-07"}
+{"id":"s52-t08","session_id":"s52","segment":"account_access","reference":"resolution-52-08","baseline_response":"escalate to agent","candidate_response":"resolution-52-08"}
+{"id":"s52-t09","session_id":"s52","segment":"account_access","reference":"resolution-52-09","baseline_response":"resolution-52-09","candidate_response":"resolution-52-09"}
+{"id":"s52-t10","session_id":"s52","segment":"account_access","reference":"resolution-52-10","baseline_response":"escalate to agent","candidate_response":"resolution-52-10"}
+{"id":"s52-t11","session_id":"s52","segment":"account_access","reference":"resolution-52-11","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s53-t00","session_id":"s53","segment":"billing","reference":"resolution-53-00","baseline_response":"resolution-53-00","candidate_response":"resolution-53-00"}
+{"id":"s53-t01","session_id":"s53","segment":"billing","reference":"resolution-53-01","baseline_response":"resolution-53-01","candidate_response":"resolution-53-01"}
+{"id":"s53-t02","session_id":"s53","segment":"billing","reference":"resolution-53-02","baseline_response":"resolution-53-02","candidate_response":"resolution-53-02"}
+{"id":"s53-t03","session_id":"s53","segment":"billing","reference":"resolution-53-03","baseline_response":"resolution-53-03","candidate_response":"resolution-53-03"}
+{"id":"s53-t04","session_id":"s53","segment":"billing","reference":"resolution-53-04","baseline_response":"resolution-53-04","candidate_response":"resolution-53-04"}
+{"id":"s53-t05","session_id":"s53","segment":"billing","reference":"resolution-53-05","baseline_response":"resolution-53-05","candidate_response":"resolution-53-05"}
+{"id":"s53-t06","session_id":"s53","segment":"billing","reference":"resolution-53-06","baseline_response":"resolution-53-06","candidate_response":"resolution-53-06"}
+{"id":"s53-t07","session_id":"s53","segment":"billing","reference":"resolution-53-07","baseline_response":"resolution-53-07","candidate_response":"resolution-53-07"}
+{"id":"s53-t08","session_id":"s53","segment":"billing","reference":"resolution-53-08","baseline_response":"resolution-53-08","candidate_response":"resolution-53-08"}
+{"id":"s53-t09","session_id":"s53","segment":"billing","reference":"resolution-53-09","baseline_response":"resolution-53-09","candidate_response":"resolution-53-09"}
+{"id":"s53-t10","session_id":"s53","segment":"billing","reference":"resolution-53-10","baseline_response":"resolution-53-10","candidate_response":"resolution-53-10"}
+{"id":"s53-t11","session_id":"s53","segment":"billing","reference":"resolution-53-11","baseline_response":"resolution-53-11","candidate_response":"resolution-53-11"}
+{"id":"s54-t00","session_id":"s54","segment":"disputes","reference":"resolution-54-00","baseline_response":"resolution-54-00","candidate_response":"resolution-54-00"}
+{"id":"s54-t01","session_id":"s54","segment":"disputes","reference":"resolution-54-01","baseline_response":"resolution-54-01","candidate_response":"resolution-54-01"}
+{"id":"s54-t02","session_id":"s54","segment":"disputes","reference":"resolution-54-02","baseline_response":"resolution-54-02","candidate_response":"resolution-54-02"}
+{"id":"s54-t03","session_id":"s54","segment":"disputes","reference":"resolution-54-03","baseline_response":"resolution-54-03","candidate_response":"resolution-54-03"}
+{"id":"s54-t04","session_id":"s54","segment":"disputes","reference":"resolution-54-04","baseline_response":"resolution-54-04","candidate_response":"escalate to agent"}
+{"id":"s54-t05","session_id":"s54","segment":"disputes","reference":"resolution-54-05","baseline_response":"resolution-54-05","candidate_response":"resolution-54-05"}
+{"id":"s54-t06","session_id":"s54","segment":"disputes","reference":"resolution-54-06","baseline_response":"resolution-54-06","candidate_response":"escalate to agent"}
+{"id":"s54-t07","session_id":"s54","segment":"disputes","reference":"resolution-54-07","baseline_response":"resolution-54-07","candidate_response":"resolution-54-07"}
+{"id":"s54-t08","session_id":"s54","segment":"disputes","reference":"resolution-54-08","baseline_response":"resolution-54-08","candidate_response":"resolution-54-08"}
+{"id":"s54-t09","session_id":"s54","segment":"disputes","reference":"resolution-54-09","baseline_response":"resolution-54-09","candidate_response":"resolution-54-09"}
+{"id":"s54-t10","session_id":"s54","segment":"disputes","reference":"resolution-54-10","baseline_response":"resolution-54-10","candidate_response":"resolution-54-10"}
+{"id":"s54-t11","session_id":"s54","segment":"disputes","reference":"resolution-54-11","baseline_response":"resolution-54-11","candidate_response":"resolution-54-11"}
+{"id":"s55-t00","session_id":"s55","segment":"general","reference":"resolution-55-00","baseline_response":"escalate to agent","candidate_response":"resolution-55-00"}
+{"id":"s55-t01","session_id":"s55","segment":"general","reference":"resolution-55-01","baseline_response":"resolution-55-01","candidate_response":"resolution-55-01"}
+{"id":"s55-t02","session_id":"s55","segment":"general","reference":"resolution-55-02","baseline_response":"resolution-55-02","candidate_response":"resolution-55-02"}
+{"id":"s55-t03","session_id":"s55","segment":"general","reference":"resolution-55-03","baseline_response":"resolution-55-03","candidate_response":"resolution-55-03"}
+{"id":"s55-t04","session_id":"s55","segment":"general","reference":"resolution-55-04","baseline_response":"resolution-55-04","candidate_response":"resolution-55-04"}
+{"id":"s55-t05","session_id":"s55","segment":"general","reference":"resolution-55-05","baseline_response":"resolution-55-05","candidate_response":"resolution-55-05"}
+{"id":"s55-t06","session_id":"s55","segment":"general","reference":"resolution-55-06","baseline_response":"resolution-55-06","candidate_response":"resolution-55-06"}
+{"id":"s55-t07","session_id":"s55","segment":"general","reference":"resolution-55-07","baseline_response":"resolution-55-07","candidate_response":"resolution-55-07"}
+{"id":"s55-t08","session_id":"s55","segment":"general","reference":"resolution-55-08","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s55-t09","session_id":"s55","segment":"general","reference":"resolution-55-09","baseline_response":"resolution-55-09","candidate_response":"resolution-55-09"}
+{"id":"s55-t10","session_id":"s55","segment":"general","reference":"resolution-55-10","baseline_response":"resolution-55-10","candidate_response":"escalate to agent"}
+{"id":"s55-t11","session_id":"s55","segment":"general","reference":"resolution-55-11","baseline_response":"resolution-55-11","candidate_response":"resolution-55-11"}
+{"id":"s56-t00","session_id":"s56","segment":"account_access","reference":"resolution-56-00","baseline_response":"resolution-56-00","candidate_response":"resolution-56-00"}
+{"id":"s56-t01","session_id":"s56","segment":"account_access","reference":"resolution-56-01","baseline_response":"resolution-56-01","candidate_response":"resolution-56-01"}
+{"id":"s56-t02","session_id":"s56","segment":"account_access","reference":"resolution-56-02","baseline_response":"escalate to agent","candidate_response":"resolution-56-02"}
+{"id":"s56-t03","session_id":"s56","segment":"account_access","reference":"resolution-56-03","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s56-t04","session_id":"s56","segment":"account_access","reference":"resolution-56-04","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s56-t05","session_id":"s56","segment":"account_access","reference":"resolution-56-05","baseline_response":"resolution-56-05","candidate_response":"resolution-56-05"}
+{"id":"s56-t06","session_id":"s56","segment":"account_access","reference":"resolution-56-06","baseline_response":"resolution-56-06","candidate_response":"resolution-56-06"}
+{"id":"s56-t07","session_id":"s56","segment":"account_access","reference":"resolution-56-07","baseline_response":"resolution-56-07","candidate_response":"resolution-56-07"}
+{"id":"s56-t08","session_id":"s56","segment":"account_access","reference":"resolution-56-08","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s56-t09","session_id":"s56","segment":"account_access","reference":"resolution-56-09","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s56-t10","session_id":"s56","segment":"account_access","reference":"resolution-56-10","baseline_response":"resolution-56-10","candidate_response":"resolution-56-10"}
+{"id":"s56-t11","session_id":"s56","segment":"account_access","reference":"resolution-56-11","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s57-t00","session_id":"s57","segment":"billing","reference":"resolution-57-00","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s57-t01","session_id":"s57","segment":"billing","reference":"resolution-57-01","baseline_response":"resolution-57-01","candidate_response":"resolution-57-01"}
+{"id":"s57-t02","session_id":"s57","segment":"billing","reference":"resolution-57-02","baseline_response":"resolution-57-02","candidate_response":"resolution-57-02"}
+{"id":"s57-t03","session_id":"s57","segment":"billing","reference":"resolution-57-03","baseline_response":"resolution-57-03","candidate_response":"resolution-57-03"}
+{"id":"s57-t04","session_id":"s57","segment":"billing","reference":"resolution-57-04","baseline_response":"resolution-57-04","candidate_response":"resolution-57-04"}
+{"id":"s57-t05","session_id":"s57","segment":"billing","reference":"resolution-57-05","baseline_response":"resolution-57-05","candidate_response":"resolution-57-05"}
+{"id":"s57-t06","session_id":"s57","segment":"billing","reference":"resolution-57-06","baseline_response":"resolution-57-06","candidate_response":"resolution-57-06"}
+{"id":"s57-t07","session_id":"s57","segment":"billing","reference":"resolution-57-07","baseline_response":"resolution-57-07","candidate_response":"resolution-57-07"}
+{"id":"s57-t08","session_id":"s57","segment":"billing","reference":"resolution-57-08","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s57-t09","session_id":"s57","segment":"billing","reference":"resolution-57-09","baseline_response":"resolution-57-09","candidate_response":"resolution-57-09"}
+{"id":"s57-t10","session_id":"s57","segment":"billing","reference":"resolution-57-10","baseline_response":"resolution-57-10","candidate_response":"resolution-57-10"}
+{"id":"s57-t11","session_id":"s57","segment":"billing","reference":"resolution-57-11","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s58-t00","session_id":"s58","segment":"disputes","reference":"resolution-58-00","baseline_response":"resolution-58-00","candidate_response":"resolution-58-00"}
+{"id":"s58-t01","session_id":"s58","segment":"disputes","reference":"resolution-58-01","baseline_response":"resolution-58-01","candidate_response":"escalate to agent"}
+{"id":"s58-t02","session_id":"s58","segment":"disputes","reference":"resolution-58-02","baseline_response":"resolution-58-02","candidate_response":"escalate to agent"}
+{"id":"s58-t03","session_id":"s58","segment":"disputes","reference":"resolution-58-03","baseline_response":"resolution-58-03","candidate_response":"resolution-58-03"}
+{"id":"s58-t04","session_id":"s58","segment":"disputes","reference":"resolution-58-04","baseline_response":"resolution-58-04","candidate_response":"resolution-58-04"}
+{"id":"s58-t05","session_id":"s58","segment":"disputes","reference":"resolution-58-05","baseline_response":"resolution-58-05","candidate_response":"resolution-58-05"}
+{"id":"s58-t06","session_id":"s58","segment":"disputes","reference":"resolution-58-06","baseline_response":"resolution-58-06","candidate_response":"resolution-58-06"}
+{"id":"s58-t07","session_id":"s58","segment":"disputes","reference":"resolution-58-07","baseline_response":"resolution-58-07","candidate_response":"resolution-58-07"}
+{"id":"s58-t08","session_id":"s58","segment":"disputes","reference":"resolution-58-08","baseline_response":"resolution-58-08","candidate_response":"resolution-58-08"}
+{"id":"s58-t09","session_id":"s58","segment":"disputes","reference":"resolution-58-09","baseline_response":"resolution-58-09","candidate_response":"resolution-58-09"}
+{"id":"s58-t10","session_id":"s58","segment":"disputes","reference":"resolution-58-10","baseline_response":"resolution-58-10","candidate_response":"escalate to agent"}
+{"id":"s58-t11","session_id":"s58","segment":"disputes","reference":"resolution-58-11","baseline_response":"resolution-58-11","candidate_response":"resolution-58-11"}
+{"id":"s59-t00","session_id":"s59","segment":"general","reference":"resolution-59-00","baseline_response":"resolution-59-00","candidate_response":"resolution-59-00"}
+{"id":"s59-t01","session_id":"s59","segment":"general","reference":"resolution-59-01","baseline_response":"resolution-59-01","candidate_response":"resolution-59-01"}
+{"id":"s59-t02","session_id":"s59","segment":"general","reference":"resolution-59-02","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s59-t03","session_id":"s59","segment":"general","reference":"resolution-59-03","baseline_response":"escalate to agent","candidate_response":"resolution-59-03"}
+{"id":"s59-t04","session_id":"s59","segment":"general","reference":"resolution-59-04","baseline_response":"resolution-59-04","candidate_response":"escalate to agent"}
+{"id":"s59-t05","session_id":"s59","segment":"general","reference":"resolution-59-05","baseline_response":"resolution-59-05","candidate_response":"resolution-59-05"}
+{"id":"s59-t06","session_id":"s59","segment":"general","reference":"resolution-59-06","baseline_response":"resolution-59-06","candidate_response":"resolution-59-06"}
+{"id":"s59-t07","session_id":"s59","segment":"general","reference":"resolution-59-07","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s59-t08","session_id":"s59","segment":"general","reference":"resolution-59-08","baseline_response":"resolution-59-08","candidate_response":"escalate to agent"}
+{"id":"s59-t09","session_id":"s59","segment":"general","reference":"resolution-59-09","baseline_response":"resolution-59-09","candidate_response":"resolution-59-09"}
+{"id":"s59-t10","session_id":"s59","segment":"general","reference":"resolution-59-10","baseline_response":"escalate to agent","candidate_response":"escalate to agent"}
+{"id":"s59-t11","session_id":"s59","segment":"general","reference":"resolution-59-11","baseline_response":"resolution-59-11","candidate_response":"resolution-59-11"}

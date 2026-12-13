@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Reliable LLM Evals: paired evaluations with honest uncertainty"
+authors:
+  - family-names: Rostami
+    given-names: Kamran
+version: 0.2.0
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/CamranRostami/reliable-llm-evals"
+keywords:
+  - llm-evaluation
+  - ai-reliability
+  - bootstrap
+  - power-analysis
+  - mcnemar
